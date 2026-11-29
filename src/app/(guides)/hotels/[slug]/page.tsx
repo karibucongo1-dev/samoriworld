@@ -42,7 +42,15 @@ function withEmphasis(text: string) {
   return parts.map((part, i) => (i % 2 === 1 ? <em key={i}>{part}</em> : part));
 }
 
-function Area({ area }: { area: HotelArea }) {
+// Agoda via CJ (publisher site 101874517, advertiser link 13989171). sid tags the site and guide in CJ reports.
+function areaAgodaUrl(query: string, guideKey: string): string {
+  return (
+    'https://www.anrdoezrs.net/click-101874517-13989171?sid=hotel-area-' + SITE_ID + '-' + guideKey +
+    '&url=' + encodeURIComponent('https://www.agoda.com/en-gb/search?textToSearch=' + encodeURIComponent(query))
+  );
+}
+
+function Area({ area, guideKey }: { area: HotelArea; guideKey: string }) {
   return (
     <>
       <h2 className="mt-12 text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">{area.heading}</h2>
@@ -77,6 +85,19 @@ function Area({ area }: { area: HotelArea }) {
       )}
       {area.activityBlurb && (
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{area.activityBlurb}</p>
+      )}
+      {area.agodaQuery && (
+        <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+          🏨{' '}
+          <a
+            href={areaAgodaUrl(area.agodaQuery, guideKey)}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            className="mt-2 inline-flex items-center gap-2 rounded-full border border-black/10 px-4 py-2 text-sm font-semibold text-teal-700 transition-colors hover:border-teal-600 hover:bg-teal-50 dark:border-white/15 dark:text-teal-400 dark:hover:bg-teal-950/30"
+          >
+            Search {area.agodaQuery.split(',')[0]} hotels on Agoda
+          </a>
+        </p>
       )}
       {area.cta && (
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
@@ -120,8 +141,14 @@ export default async function HotelGuidePage({ params }: PageProps) {
           <hr className="my-10 border-black/5 dark:border-white/10" />
 
           {guide.areas.map((area) => (
-            <Area key={area.heading} area={area} />
+            <Area key={area.heading} area={area} guideKey={guide.key} />
           ))}
+
+          {guide.areas.some((a) => a.agodaQuery) && (
+            <p className="mt-8 text-xs leading-relaxed text-zinc-500 dark:text-zinc-500">
+              Agoda links are affiliate links: we may earn a commission if you book, at no extra cost to you.
+            </p>
+          )}
 
           <h2 className="mt-12 text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50">Quick Comparison</h2>
           <table className="mt-3 w-full border-collapse overflow-hidden rounded-2xl border border-black/5 text-sm dark:border-white/10">

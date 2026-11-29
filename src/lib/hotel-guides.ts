@@ -7,6 +7,8 @@ export interface HotelArea {
   skipIf?: string;
   activityBlurb?: string;
   cta?: { label: string; href: string };
+  /** Agoda search text for this area (e.g. 'Dubai Marina, Dubai'). When set, the page shows a tracked Agoda hotel search link. */
+  agodaQuery?: string;
   dayTrips?: { label: string; text: string }[];
 }
 
@@ -39,6 +41,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Downtown Dubai — Best for First-Timers',
+        agodaQuery: 'Downtown Dubai',
         paragraphs: [
           'Home to the Burj Khalifa and Dubai Mall, Downtown is the most convenient base if this is your first visit. Everything from fountain shows to world-class shopping is walkable.',
         ],
@@ -50,6 +53,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Dubai Marina & JBR — Best for Beach + Nightlife',
+        agodaQuery: 'Dubai Marina, Dubai',
         paragraphs: [
           "A high-rise waterfront strip with direct beach access, a lively promenade (The Walk), and the Marina's boat and yacht scene. This is where most first-time visitors *think* they want to stay after seeing it on Instagram — and for good reason.",
         ],
@@ -61,6 +65,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Deira & Bur Dubai — Best for Culture and Budget',
+        agodaQuery: 'Deira, Dubai',
         paragraphs: [
           'The older, more traditional side of the city — gold souks, spice markets, the Dubai Creek abra (water taxi) crossing, and noticeably lower hotel prices than Downtown or the Marina.',
         ],
@@ -71,6 +76,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Palm Jumeirah — Best for a Splurge',
+        agodaQuery: 'Palm Jumeirah, Dubai',
         paragraphs: [
           'The man-made island is almost entirely resort hotels, so this is less a "neighborhood" and more a destination in itself. Expect higher prices and a more resort-holiday pace than a city-trip pace.',
         ],
@@ -118,6 +124,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Nairobi — Best for Your First & Last Night',
+        agodaQuery: 'Nairobi, Kenya',
         paragraphs: [
           "Nairobi is less a destination in itself and more a practical hub: international flights land here, and it's the jumping-off point for safaris. Most travelers spend 1 night on arrival and 1 on departure, not much more.",
         ],
@@ -129,6 +136,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Maasai Mara & Safari Lodges — The Main Event',
+        agodaQuery: 'Maasai Mara, Kenya',
         paragraphs: [
           'This is where most of the trip budget and time should go. Lodges range from mid-range tented camps to ultra-luxury private conservancies. Booking accommodation here is really booking the safari experience itself — game drives are usually included or bundled.',
         ],
@@ -140,6 +148,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Diani Beach & the Coast — Best for Unwinding After Safari',
+        agodaQuery: 'Diani Beach, Kenya',
         paragraphs: [
           'After days of early-morning game drives, most travelers add 3–4 nights on the coast — Diani Beach or Mombasa — to decompress. White sand, warm water, a completely different pace.',
         ],
@@ -186,6 +195,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Westminster & Central London — Best for First-Timers',
+        agodaQuery: 'Westminster, London',
         paragraphs: [
           'Big Ben, Westminster Abbey, Buckingham Palace, and the West End theatre district are all within walking distance or a short Tube ride. This is the highest-priced area, but it minimizes travel time between sights.',
         ],
@@ -197,6 +207,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'South Bank — Best for Culture and Views',
+        agodaQuery: 'South Bank, London',
         paragraphs: [
           'Home to the London Eye, Tate Modern, Borough Market, and some of the best skyline views across the Thames toward Westminster. Slightly less central than Westminster, but with a livelier, more walkable riverside feel.',
         ],
@@ -208,6 +219,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Shoreditch & East London — Best for a Local Feel',
+        agodaQuery: 'Shoreditch, London',
         paragraphs: [
           "Street art, independent coffee shops, Brick Lane's curry houses, and a younger, more residential vibe. Further from the postcard sights, but well-connected by Tube and Overground, and noticeably better value.",
         ],
@@ -252,6 +264,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'West Bay & The Corniche — Best for First-Timers',
+        agodaQuery: 'West Bay, Doha',
         paragraphs: [
           "Doha's skyline district — glass towers, five-star hotels, and the Corniche waterfront promenade with views back toward the city. Central, walkable along the water, and close to West Bay's business and dining scene.",
         ],
@@ -263,6 +276,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Souq Waqif & Old Doha — Best for Culture',
+        agodaQuery: 'Souq Waqif, Doha',
         paragraphs: [
           "The restored traditional market area — narrow lanes, spice stalls, falcons for sale, shisha cafes, and some of the city's best local restaurants. Hotels here lean boutique and heritage-style rather than glass-tower modern.",
         ],
@@ -273,6 +287,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'The Pearl — Best for a Resort Feel',
+        agodaQuery: 'The Pearl, Doha',
         paragraphs: [
           'A man-made island of marinas, upscale shopping, and beachfront residential-style hotels. More relaxed and resort-like than West Bay, with a Mediterranean-village feel.',
         ],
@@ -317,6 +332,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Gombe — Best for First-Timers',
+        agodaQuery: 'Gombe, Kinshasa',
         paragraphs: [
           "Kinshasa's business and diplomatic district, sitting right on the Congo River. This is where most embassies, international hotels, and upscale restaurants are concentrated, and it's the most straightforward base for a first visit — walkable riverfront, better security infrastructure, and easy access to the rest of the city by car.",
         ],
@@ -327,6 +343,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'La Cité (Downtown) — Best for Culture and Local Life',
+        agodaQuery: 'Kinshasa, Democratic Republic of the Congo',
         paragraphs: [
           "The historic heart of the city — markets, street vendors, and the daily rhythm of Kinshasa life. Accommodation here tends to be simpler and more budget-friendly than Gombe, and it puts you closer to Matonge and Bandal, the neighborhoods most associated with Congolese rumba and nightlife.",
         ],
@@ -391,6 +408,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Corniche & Downtown — Best for First-Timers',
+        agodaQuery: 'Corniche, Abu Dhabi',
         paragraphs: [
           "The Corniche is Abu Dhabi's waterfront promenade, lined with parks, beaches, and a growing skyline. Staying here puts you close to the Qasr Al Watan palace-turned-museum and within easy reach of the rest of the city.",
         ],
@@ -402,6 +420,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Saadiyat Island — Best for Culture and Beaches',
+        agodaQuery: 'Saadiyat Island, Abu Dhabi',
         paragraphs: [
           "Home to the Louvre Abu Dhabi and some of the city's best beaches, Saadiyat has a quieter, more resort-like pace than downtown. Hotels here lean upscale, with a cultural-district feel that's distinct from the rest of the city.",
         ],
@@ -412,6 +431,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Yas Island — Best for Theme Parks and Families',
+        agodaQuery: 'Yas Island, Abu Dhabi',
         paragraphs: [
           "Yas Island is essentially Abu Dhabi's entertainment hub — Ferrari World, Yas Waterworld, Warner Bros. World, and the Yas Marina Circuit (home of the Abu Dhabi Grand Prix) are all here, alongside a large outlet mall.",
         ],
@@ -456,6 +476,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Marina Bay — Best for First-Timers',
+        agodaQuery: 'Marina Bay, Singapore',
         paragraphs: [
           'Home to Marina Bay Sands, the Gardens by the Bay Supertrees, and the skyline views Singapore is known for. This is the most central, iconic base, though also the most expensive.',
         ],
@@ -467,6 +488,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Orchard Road — Best for Shopping and Convenience',
+        agodaQuery: 'Orchard Road, Singapore',
         paragraphs: [
           "Singapore's main shopping boulevard, lined with malls and mid-to-upscale hotels. Centrally located with excellent MRT connections to everywhere else in the city.",
         ],
@@ -478,6 +500,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Chinatown & Tanjong Pagar — Best for a Local, Budget-Friendly Feel',
+        agodaQuery: 'Chinatown, Singapore',
         paragraphs: [
           "Historic shophouses, hawker centres, and a livelier, more affordable stretch of the city. Well-connected by MRT and walking distance to some of Singapore's best cheap eats.",
         ],
@@ -522,6 +545,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'KLCC (Petronas Towers Area) — Best for First-Timers',
+        agodaQuery: 'KLCC, Kuala Lumpur',
         paragraphs: [
           "The most iconic base — the Petronas Twin Towers, KLCC Park, and Suria KLCC mall are all here. Hotels skew upscale, and the area feels the most polished and international of KL's districts.",
         ],
@@ -532,6 +556,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Bukit Bintang — Best for Food and Nightlife',
+        agodaQuery: 'Bukit Bintang, Kuala Lumpur',
         paragraphs: [
           "KL's main entertainment and street-food district — Jalan Alor's night market is a short walk from most hotels here, alongside malls, bars, and a lively backpacker and boutique-hotel scene.",
         ],
@@ -542,6 +567,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Chinatown (Petaling Street) — Best for History and Budget',
+        agodaQuery: 'Petaling Street, Kuala Lumpur',
         paragraphs: [
           "KL's oldest commercial district, with heritage shophouses, temples, and the covered Petaling Street market. Accommodation here is noticeably cheaper than KLCC or Bukit Bintang.",
         ],
@@ -586,6 +612,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Mahé — Best for First-Timers and Convenience',
+        agodaQuery: 'Mahe Island, Seychelles',
         paragraphs: [
           'The largest island and home to the international airport, so almost every trip starts and ends here. Victoria (the capital) and Beau Vallon Beach are the main draws, along with a wider range of hotel budgets than the smaller islands.',
         ],
@@ -597,6 +624,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Praslin — Best for Beaches and Nature',
+        agodaQuery: 'Praslin, Seychelles',
         paragraphs: [
           "Home to Anse Lazio (regularly ranked among the world's best beaches) and the Vallée de Mai, a UNESCO-listed forest where the giant coco de mer palm grows wild. Quieter and less developed than Mahé, with a more resort-and-nature focus.",
         ],
@@ -608,6 +636,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'La Digue — Best for a Slower, Car-Free Pace',
+        agodaQuery: 'La Digue, Seychelles',
         paragraphs: [
           "The smallest and most laid-back of the three, with ox-carts and bicycles as the main way of getting around instead of cars. Anse Source d'Argent — the boulder-lined beach seen in countless Seychelles postcards — is here.",
         ],
@@ -652,6 +681,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Grand Baie & the North Coast — Best for First-Timers',
+        agodaQuery: 'Grand Baie, Mauritius',
         paragraphs: [
           "Mauritius's liveliest coastal area, with the widest range of restaurants, bars, and beach clubs on the island, plus calm, swimmable lagoon water. Most resorts and the biggest concentration of watersports operators are here.",
         ],
@@ -663,6 +693,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Flic en Flac & the West Coast — Best for Sunsets and Diving',
+        agodaQuery: 'Flic en Flac, Mauritius',
         paragraphs: [
           "Known for calm water, some of the island's best diving and snorkeling, and west-facing beaches that make for excellent sunsets. Quieter and more resort-focused than Grand Baie.",
         ],
@@ -674,6 +705,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Le Morne & the South Coast — Best for a Wilder, Quieter Feel',
+        agodaQuery: 'Le Morne, Mauritius',
         paragraphs: [
           'Anchored by Le Morne Brabant, a dramatic UNESCO-listed mountain jutting into the sea, this coast is less developed and known for strong winds that make it a top kitesurfing destination.',
         ],
@@ -719,6 +751,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Le Marais (3rd/4th) — Best for First-Timers',
+        agodaQuery: 'Le Marais, Paris',
         paragraphs: [
           'Cobblestone streets, historic Jewish quarter, trendy boutiques, and easy walking distance to Notre-Dame, the Louvre, and the Seine. One of the most atmospheric and centrally located bases in the city.',
         ],
@@ -730,6 +763,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Saint-Germain-des-Prés (6th) — Best for a Classic, Elegant Paris',
+        agodaQuery: 'Saint-Germain-des-Pres, Paris',
         paragraphs: [
           'Home to historic cafés (Les Deux Magots, Café de Flore), the Luxembourg Gardens, and some of the city\'s best bookshops and galleries. This is the "two-hour lunch" version of Paris — elegant, literary, unhurried.',
         ],
@@ -740,6 +774,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Montmartre (18th) — Best for Views and a Village Feel',
+        agodaQuery: 'Montmartre, Paris',
         paragraphs: [
           "Perched on Paris's highest hill, home to Sacré-Cœur and a maze of steep, artsy streets that still feel like a village within the city. More budget-friendly than central Paris, with genuinely different views over the rooftops.",
         ],
@@ -786,6 +821,7 @@ export const hotelGuides: HotelGuide[] = [
     areas: [
       {
         heading: 'Midtown Manhattan — Best for First-Timers',
+        agodaQuery: 'Midtown Manhattan, New York',
         paragraphs: [
           'Times Square, Broadway theatres, the Empire State Building, and Rockefeller Center are all here or a short walk away. The most convenient base for a first visit, though also the busiest and priciest.',
         ],
@@ -797,6 +833,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Lower Manhattan / Financial District — Best for History and Views',
+        agodaQuery: 'Financial District, New York',
         paragraphs: [
           'Home to the 9/11 Memorial, the Statue of Liberty ferry departure point, and increasingly good waterfront dining. Quieter in the evenings than Midtown, with some of the best skyline and harbor views in the city.',
         ],
@@ -807,6 +844,7 @@ export const hotelGuides: HotelGuide[] = [
       },
       {
         heading: 'Brooklyn (Williamsburg/DUMBO) — Best for a Local, Trendy Feel',
+        agodaQuery: 'Williamsburg, Brooklyn, New York',
         paragraphs: [
           'Independent coffee shops, some of the best skyline views of Manhattan (especially from DUMBO), and a younger, more residential vibe. A short subway ride from Manhattan, with noticeably better value on food and often on hotels too.',
         ],
