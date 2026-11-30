@@ -8,3 +8,4 @@ incoming/
 *.tsbuildinfo
 out-*/
 out-*.zip
+seo-audit/*-gsc/
