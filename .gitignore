@@ -10,3 +10,4 @@ out-*/
 out-*.zip
 seo-audit/*-gsc/
 karibucongo/site/kc-cache/
+karibucongo/site/kc-flights-config.php
