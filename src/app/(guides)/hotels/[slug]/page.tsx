@@ -4,6 +4,7 @@ import { hotelGuides, getHotelGuide, type HotelArea } from '@/lib/hotel-guides';
 import { absoluteUrl, SITE_ID, SITE_NAME } from '@/lib/site-config';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
+import JsonLd from '@/components/JsonLd';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!guide || guide.site !== SITE_ID) return {};
 
   return {
-    title: `${guide.title} | ${SITE_NAME}`,
+    title: `${guide.metaTitle ?? guide.title} | ${SITE_NAME}`,
     description: guide.metaDescription ?? guide.heroSubtitle,
     alternates: {
       canonical: absoluteUrl(`/hotels/where-to-stay-in-${guide.key}/`),
@@ -104,6 +105,8 @@ function Area({ area, guideKey }: { area: HotelArea; guideKey: string }) {
           👉{' '}
           <a
             href={area.cta.href}
+            target="_blank"
+            rel="sponsored nofollow noopener"
             className="mt-2 inline-flex items-center gap-2 rounded-full border border-black/10 px-4 py-2 text-sm font-semibold text-teal-700 transition-colors hover:border-teal-600 hover:bg-teal-50 dark:border-white/15 dark:text-teal-400 dark:hover:bg-teal-950/30"
           >
             {area.cta.label}
@@ -126,9 +129,47 @@ export default async function HotelGuidePage({ params }: PageProps) {
   const agodaUrl =
     'https://www.anrdoezrs.net/click-101874517-13989171?sid=hotel-guide-' + SITE_ID +
     '&url=' + encodeURIComponent('https://www.agoda.com/en-gb/search?textToSearch=' + encodeURIComponent(agodaCity));
+  const pageUrl = absoluteUrl(`/hotels/where-to-stay-in-${guide.key}/`);
+  const publisher = { '@type': 'Organization', name: SITE_NAME, url: absoluteUrl('/') };
 
   return (
     <>
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') },
+            { '@type': 'ListItem', position: 2, name: 'Hotels', item: absoluteUrl('/hotels/') },
+            { '@type': 'ListItem', position: 3, name: guide.title, item: pageUrl },
+          ],
+        }}
+      />
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: guide.metaTitle ?? guide.title,
+          description: guide.metaDescription ?? guide.heroSubtitle,
+          url: pageUrl,
+          mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+          inLanguage: 'en-GB',
+          ...(guide.updated ? { dateModified: guide.updated } : {}),
+          author: publisher,
+          publisher,
+        }}
+      />
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: guide.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+          })),
+        }}
+      />
       <SiteHeader />
       <main>
         <section className="relative overflow-hidden">
@@ -138,6 +179,21 @@ export default async function HotelGuidePage({ params }: PageProps) {
           </div>
         </section>
         <article className="mx-auto max-w-3xl px-6 py-12">
+          {guide.directAnswer && (
+            <p className="text-lg leading-relaxed text-zinc-700 dark:text-zinc-300">{guide.directAnswer}</p>
+          )}
+          {guide.destinationGuide && (
+            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Planning the whole trip? Read our{' '}
+              <a
+                href={guide.destinationGuide}
+                className="font-semibold text-teal-700 underline hover:text-teal-800 dark:text-teal-400"
+              >
+                {guide.key.charAt(0).toUpperCase() + guide.key.slice(1)} travel guide
+              </a>{' '}
+              for the main sights and how to get there.
+            </p>
+          )}
           <hr className="my-10 border-black/5 dark:border-white/10" />
 
           {guide.areas.map((area) => (
