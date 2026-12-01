@@ -132,3 +132,51 @@ Use Search Console Pages and Queries, compared with the 16-month export in `seo-
 | 90 days | 1 Mar 2027 | Keep, refine or roll back each change against the baseline; next batch from the audit (Istanbul, Rome, Paris hubs; luggage cluster). |
 
 No ranking or traffic gains are claimed; the numbers are small and only observed data will count.
+
+## Follow-up (Prompt C), 1 Dec 2026
+
+Branch `seo/samori-net-followup-2026-12`, created from `main` at `795effe` (which includes the work above, PR #9). Nothing deployed or pushed; no deploy or pull script run; `karibucongo/`, `samori-co-uk/` and config and key files untouched.
+
+### What changed (3 commits)
+
+| Commit | Change |
+|---|---|
+| `344b8c0` | **Seven live-only product pages brought into git.** `luggage`, `samsonite-neopulse-spinner`, `samsonite-litebox`, `samsonite-scure-spinner`, `samsonite-base-boost-spinner`, `patagonia` and `belkin-travelbag` were copied from `d3216e7:samori-net/live/<page>/` into `public/<page>/` with `git checkout d3216e7 -- …` and `git mv`, every file in each folder (37 files), content unchanged. Six of them also load the shared root stylesheet `/samori-theme.css`, which wasn't in `public/`, so it came in the same way (identical to the snapshot, and the snapshot copy matched the live file byte for byte on 1 Dec). The git blob hashes of all 38 files match `d3216e7` exactly. |
+| `8c9912e` | **Affiliate link hygiene.** `sponsored` added to the 11 Amazon links that lacked it, as `rel="nofollow sponsored noopener"`, keeping each link's existing `target` (and `noreferrer` on the four that had it): 1 each on Neopulse, S'Cure, Base Boost and Patagonia, 4 on `stover`, 3 on `stover-women`. Stover Women `<title>` suffix " \| Samori" → " \| Samori World". The diff changes only `rel` values and that one title. |
+| `4a6b27a` | **Pointe-Noire description.** "how to get there by air or from Pointe-Noire" → "… from Brazzaville" in the meta, og and twitter descriptions and the JSON-LD description (the same phrase in 4 places, nothing else changed). The meta description is now 142 characters. |
+
+Affiliate check script (all Amazon, Impact-free product pages; counts links to Amazon, Travelpayouts, Agoda/CJ, Klook, KKday and the flight/booking sites):
+
+| Page | Affiliate links | Missing `sponsored` before | After |
+|---|---|---|---|
+| samsonite-neopulse-spinner | 6 | 1 | 0 |
+| samsonite-scure-spinner | 6 | 1 | 0 |
+| samsonite-base-boost-spinner | 6 | 1 | 0 |
+| patagonia | 6 | 1 | 0 |
+| stover | 9 | 4 | 0 |
+| stover-women | 9 | 3 | 0 |
+| samsonite-litebox, bagsmart, bagsmart-2pcs, luhxe | 6 / 3 / 3 / 3 | 0 | 0 |
+| **Total (12 pages)** | **57** | **11** | **0** |
+
+Finding: the 11 links that lacked `sponsored` are exactly the Amazon links with **no Associates `tag=` parameter** (Patagonia 1, Base Boost 1, Neopulse 1, S'Cure 1, Stover Women 3, Stover 4), so they currently earn no commission. They look like plain "related product" links. Marking them `sponsored` is harmless; adding your Associates tag would be a separate change, and I haven't made it.
+
+### Test and build results
+
+- `npm test`: **12 tests, 12 pass, 0 fail.**
+- `NEXT_PUBLIC_SITE_URL=https://www.samori.net npm run build`: **succeeds** ("Compiled successfully"); `out/index.html` canonical is `https://www.samori.net/`; `out/samori-theme.css` is in the export.
+- **Sitemap: 54 URLs (was 47)**, now including `/belkin-travelbag/`, `/luggage/`, `/patagonia/`, `/samsonite-base-boost-spinner/`, `/samsonite-litebox/`, `/samsonite-neopulse-spinner/` and `/samsonite-scure-spinner/`.
+- **Consent:** a static scan of all 60 `out/**/index.html` files finds none that loads GA (googletagmanager), emrld.ltd or tpembd/tp.media directly. A headless-Chromium load of the seven new pages without accepting cookies made no request to Google Analytics, emrld.ltd, tpembd, tp.media or Metricool.
+
+### Report only (no changes)
+
+**Stray nested Pointe-Noire copy.** `public/destinations/pointe-noire/images/samori-net/destinations/pointe-noire/` holds a copy of the Pointe-Noire page (`index.html`) and two port photos (492 KB in all). It came in with `933e875`, nothing links to it, its canonical points to `/destinations/pointe-noire/` and the sitemap leaves it out, but it is live (HTTP 200). To remove it:
+
+1. In git: `git rm -r public/destinations/pointe-noire/images/samori-net` and commit (after checking the two photos are also in `public/destinations/pointe-noire/images/`; the main page doesn't reference the nested copies).
+2. On the server, because `deploy.sh` is additive and never deletes: in cPanel File Manager, open `public_html/destinations/pointe-noire/images/`, select the `samori-net` folder and delete it; or over SSH, `rm -r /home/samopsep/public_html/destinations/pointe-noire/images/samori-net` (check the path with `ls` first). Then confirm `curl -s -o /dev/null -w '%{http_code}\n' https://www.samori.net/destinations/pointe-noire/images/samori-net/destinations/pointe-noire/` returns 404.
+3. Optional: a `Redirect 301 /destinations/pointe-noire/images/samori-net/destinations/pointe-noire/ /destinations/pointe-noire/` line in `public/.htaccess`. Not really needed, since the canonical already points to the real page and Google shows no impressions for it.
+
+**Should `/belkin-travelbag/` load `consent.js`?** Correction to section 3 above: it already does, as `<script src="https://www.samori.net/consent.js" defer>` with an absolute URL. My earlier check only looked for `/consent.js`. So the cookie banner and "Cookie settings" work there. Two differences from the other product pages:
+- It has no `data-load="ga"`, so Google Analytics never loads on that page, even after Accept. If you want the page measured like the others, change the tag to `<script src="/consent.js" data-load="ga" defer>`.
+- The absolute URL works on samori.net. The page also links to `https://www.samori.co.uk/belkin-travelbag/`; if the same file is used on samori.co.uk, the absolute URL would load samori.net's consent script there instead of that site's own. A relative `/consent.js` avoids that.
+
+Its three Belkin affiliate links (Impact, via `belkinuk.evyy.net`) already have `rel="nofollow sponsored noopener"` and `target="_blank"`. I couldn't check the samori.co.uk copy: that site answered with a Cloudflare challenge (HTTP 403).
