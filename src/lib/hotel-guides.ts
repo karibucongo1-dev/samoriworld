@@ -19,6 +19,14 @@ export interface HotelGuide {
   heroSubtitle: string;
   /** Optional shorter text for the meta description (110-160 characters); falls back to heroSubtitle. */
   metaDescription?: string;
+  /** Optional <title> text (before " | Site name"); falls back to title, which is also the H1. */
+  metaTitle?: string;
+  /** Optional two-sentence direct answer shown under the hero, before the areas. */
+  directAnswer?: string;
+  /** Optional path of the matching destination guide, linked under the direct answer. */
+  destinationGuide?: string;
+  /** Optional ISO date the guide was last reviewed; used as dateModified in the Article JSON-LD. */
+  updated?: string;
   areas: HotelArea[];
   comparisonTable: { headers: string[]; rows: string[][] };
   faqs: { question: string; answer: string }[];
@@ -34,6 +42,11 @@ export const hotelGuides: HotelGuide[] = [
     key: 'dubai',
     site: 'samori-net',
     title: 'Where to Stay in Dubai',
+    metaTitle: 'Where to Stay in Dubai — Best Areas & Hotels',
+    directAnswer:
+      'For a first visit, stay in Downtown Dubai to be near the Burj Khalifa and Dubai Mall, or in Dubai Marina & JBR if you want the beach and nightlife on your doorstep. Deira and Bur Dubai suit a budget or culture-focused trip and Palm Jumeirah is the splurge option; the table below compares all four.',
+    destinationGuide: '/destinations/dubai/',
+    updated: '2026-12-01',
     metaDescription:
       'Dubai is spread out, and the wrong base can mean an hour in taxis every day. How to choose the right area, plus stays and experiences worth booking.',
     heroSubtitle:
@@ -119,6 +132,11 @@ export const hotelGuides: HotelGuide[] = [
     key: 'kenya',
     site: 'samori-net',
     title: 'Where to Stay in Kenya',
+    metaTitle: 'Where to Stay in Kenya — Best Areas & Hotels',
+    directAnswer:
+      'Most Kenya trips use three bases: one or two nights in Nairobi for flights and logistics, three or four nights on safari in the Maasai Mara, and three or four nights on the coast at Diani or Mombasa. Mara lodges are usually sold as part of a safari package, so choose the safari first and the coast hotel second.',
+    destinationGuide: '/destinations/kenya/',
+    updated: '2026-12-01',
     heroSubtitle:
       "Kenya isn't a one-base trip — most itineraries split time between Nairobi, a safari region, and often the coast. Here's how to structure it.",
     areas: [
@@ -188,6 +206,11 @@ export const hotelGuides: HotelGuide[] = [
     key: 'london',
     site: 'samori-net',
     title: 'Where to Stay in London',
+    metaTitle: 'Where to Stay in London — Best Areas & Hotels',
+    directAnswer:
+      'For a first visit, stay in Westminster and Central London to be closest to the main sights and theatres; choose the South Bank for museums and river views, or Shoreditch and East London for a more local feel and better value. All three areas are well served by the Tube, so the choice is about atmosphere and budget rather than access.',
+    destinationGuide: '/destinations/london/',
+    updated: '2026-12-01',
     metaDescription:
       'London is huge, and the "right" area depends on the kind of trip you\'re after — history and icons, riverside culture, or a more local, less touristy feel.',
     heroSubtitle:
@@ -259,6 +282,11 @@ export const hotelGuides: HotelGuide[] = [
     key: 'doha',
     site: 'samori-net',
     title: 'Where to Stay in Doha',
+    metaTitle: 'Where to Stay in Doha — Best Areas & Hotels',
+    directAnswer:
+      'For a first visit, stay in West Bay along the Corniche for skyline views and easy access to the museums; choose Souq Waqif and Old Doha for culture and food, or The Pearl for a quieter, resort-style stay. Doha is compact, so two or three days covers the city from any of the three areas.',
+    destinationGuide: '/destinations/doha/',
+    updated: '2026-12-01',
     heroSubtitle:
       'Doha is compact compared to other Gulf cities, but the areas still feel distinct — modern skyline, old-world souq, or man-made island resort.',
     areas: [
