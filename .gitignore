@@ -15,6 +15,3 @@ seo-audit/*.zip
 
 # Server-only secrets and runtime cache (never commit)
 karibucongo/site/kc-stays-config.php
-
-# Server-only secrets and runtime cache (never commit)
-karibucongo/site/kc-stays-config.php
