@@ -1,4 +1,4 @@
-912ce733ecc3053a436c9ff8fcccc10f99a3374bd9bf1e3bd0217e7e9fc1b4dc  ./.htaccess
+26c238a3e263e28e1df19d136e90043f2252d6b65405674382d1df8090024cdb  ./.htaccess
 75d3ee3a72339f661048ee09a58c4370e31d369212f65bf64c34d7ac342b066f  ./.well-known/security.txt
 ffe880fc416c1209c327c7548b03367e6e41145b0ea1472bf3eda9ede23cbf06  ./404.html
 ffe880fc416c1209c327c7548b03367e6e41145b0ea1472bf3eda9ede23cbf06  ./404/index.html
@@ -149,7 +149,7 @@ eeede430caf9530e16f0b72de2a0f1e1f3a236599e6ca3296e2fc607b7e4e285  ./_not-found/_
 003ba1c009b53b7aab344d4bf6a078f470f2ae5983201e728216c07f91b26d8f  ./_not-found/__next._tree.txt
 29bc69022e61dd31cba8b9c2389f9a1b8ec6b94cfb691d2c0b58ed9924bb2f03  ./_not-found/index.html
 0e63e1334a89f54efec064277dbf461bfc9d150ca5464ecc5980817e393a196c  ./_not-found/index.txt
-d6b7cbd51330d1f78049780daa608c8d7ec50f76ef668e7729faae77c72070d6  ./about/index.html
+52781fc599242c4a46da1b5ad0220af1b58a288416073eaccb27d2541beaf71b  ./about/index.html
 1bc09b788a49897fd1242b791b50da3c26029eaf6855e25c2b00b2dccf12b247  ./blog/bali-budget-guide/__next._full.txt
 fab96bdfd5b0f37580e55e5c1e511c1a3656665e4f5e597366d1734b03402374  ./blog/bali-budget-guide/__next._tree.txt
 f0e4813ef2e24a6f4a64f8dd7b394b068451f0d7569a897f3620421c798ac64b  ./blog/bali-budget-guide/__next.blog.bali-budget-guide.__PAGE__.txt
@@ -822,7 +822,7 @@ da7152a4f248ccc958ec796c1262fcc80f16bc744f9871d711b247b7c4acc3ba  ./discover-con
 7ffa46dd3e458119cc1c7cacf7b517b5be0341c91b1913fb9a7c6adce158b962  ./discover-congo/bombo-lumene/images/road-hills.webp
 7890ab384dc2fee9c112c0e69267cf541a0c921628e09bda3593cc038d2fc26c  ./discover-congo/bombo-lumene/images/run-grass.webp
 83dc2b594b039e832cfdabff799e89ad70c3c33eb52681f78c5185b17b8b37bd  ./discover-congo/bombo-lumene/images/savanna-birds.webp
-5fe4c356c792d56817c0d7e58130e15297ff664d318f99c67ad2670f435ba838  ./discover-congo/bombo-lumene/index.html
+223045f5efe3fdc05faf968d6c4d4bf6f08aa63e91341fa7269c667684036761  ./discover-congo/bombo-lumene/index.html
 1502bd9491bcb19d3c65e100b0d16b5ed77e7fa01b7dcbde19af0d15e8dd5f3b  ./discover-congo/brazzaville/index.html
 3ea3a4e24312948d33ea1f1549df45a84fb9d765298c65cf50ba5c4eb46c60b0  ./discover-congo/conkouati/conkouati.css
 d89d6260f35fc28a77b516be50f22a9fcd9d50d980c4881a23d7741043c5b5bc  ./discover-congo/conkouati/images/boat-trip.jpg
@@ -903,7 +903,7 @@ e25f9df957efa2d4d13615bab289dc99a7cce95c43f1a1c11c184487ecf99fee  ./discover-con
 51780d6d1e5e1fe08a9900b1c79b406a519442ac11eda42fb514013aae12d4c5  ./discover-congo/lola-ya-bonobo/images/trampoline-play.webp
 f0259ef1a95aa9cbb6b7a248f2eb097f9fa0295d07afb150ec01d67b1c2a60ba  ./discover-congo/lola-ya-bonobo/images/vine-climb.webp
 cb87d5886d07e88695f2c37c8e948cd223b3c8b920d82ce9e65ff51291f8337e  ./discover-congo/lola-ya-bonobo/images/young-walking.webp
-df2ec1a127e307d2757cf1876324e52b97e2b4ed533f95379e9d9dab781a4325  ./discover-congo/lola-ya-bonobo/index.html
+cb9c6e6087d547fda31a0cfd5f22eca07bd2bfdd222fcab8a368f059cea261fb  ./discover-congo/lola-ya-bonobo/index.html
 5ebe6e364ea9b269d62b3e4a9c2f72bf1585d60099e934016ec4d5827e543161  ./discover-congo/lola-ya-bonobo/lola-ya-bonobo.css
 bf909d2068cbb95cd8435cf4dc4a54196889b73fb843732ff20403a337a0e2e0  ./discover-congo/lubumbashi/index.html
 ba17c08b18de123e1d102a5229fdfdef4a5982edbb7c2f3f233eb2e19c8a1efa  ./discover-congo/muanda/images/banana-port.jpg
@@ -968,7 +968,7 @@ b6007eef667bdf16c65ccbb640fe2f321f18b891a63ce417550ae36993338eda  ./discover-con
 1f4c6cdb1e966b5663bbfa639f10b417d5773883c7a3adbb491dcfbca27c1bdd  ./discover-congo/zongo-falls/images/visitors-mist.webp
 00687b325fd6d3133addf766e4fcb4ac5ff87139db8bf3859ba5abcfddaec945  ./discover-congo/zongo-falls/images/visitors-selfie.webp
 a5752f04b1b4f067f6da914af4a385aa59b03c947d0e86278659cb44d8925870  ./discover-congo/zongo-falls/images/visitors-viewpoint.webp
-9bf2d5ab87cd36cca0191d28a1a1a487bc2d896afc6fb97aac244aa53f18f6fc  ./discover-congo/zongo-falls/index.html
+d52cc221649a0ed7ab031afa8820bcf04da70e71955f86b373eebc16ac97bc87  ./discover-congo/zongo-falls/index.html
 c7e72d4ec4cb3a8bda824eb9f2e3d1c0de3e15d2835a2e594866e68e67852f22  ./discover-congo/zongo-falls/zongo-falls.css
 f45c8907787dd03a1535ecd19dc9104811c4bcb64e173b3b919569dfd47b5f36  ./esim/__next._full.txt
 fbefd8b3ae4acb2197a97e54abcde4f40f17ed3007b1d72f0963d2e331495762  ./esim/__next._tree.txt
@@ -1141,9 +1141,11 @@ ad20667f794255294be4355ba4818ffba499d62ad25e51c03526c959135545da  ./images/stay-
 f102dcb979d4a279ac8e79633895e56b8ec4a3955c7b3f4366bef33244d548da  ./index.html
 5add83cec425783cd24ad20ffb924594132831b68336e40a53486cd461230696  ./index.txt
 9b3fd07740334cf72d5e2014872372a57c4cd0f260a7dea65ea4ff8f106a8080  ./kc-area-agoda.js
+767c2599782a21f0bb2e5e4093180e49f91858990297fbbea823eb257bcab725  ./kc-flights-config.example.php
 1f0e3eb3f7e0b311405793ab4cffccf6003e81cc9a03fd1bb0f440ebbc604607  ./kc-flights-widget.js
 2ac793437b713c27fd56d211382aa0db9761ccda791514f5c062be80ceb017a3  ./kc-flights.php
 3f8d7af3f06313ce8713f8f8f84b0e051eca8dd5b4af8031b9300d31597dac16  ./kc-related.js
+bdbd6c8ebf310b6178001dd806c172436e5e7152ffe89f9676f86131765d3407  ./kc-stays-config.example.php
 bdbd6c8ebf310b6178001dd806c172436e5e7152ffe89f9676f86131765d3407  ./kc-stays-config.php
 a3782d53de6f252e90d573f1f22fc93426475d5de029bc6176b7faf29d1ed3c4  ./kc-stays-widget.js
 7f4a785bd4dfd51c8cc9efbd47d7a3b8181408957e82ce5539455a8bd7e268a9  ./kc-stays.php
