@@ -17,6 +17,11 @@ Options -Indexes
   RewriteCond %{REQUEST_METHOD} !^(GET|HEAD)$
   RewriteRule .* - [R=405,L]
 
+  # Abidjan guide consolidated on Karibu Congo (added 2026-12-07). Page URL only;
+  # /destinations/abidjan/images/ is left alone.
+  RewriteCond %{HTTP_HOST} ^(www\.)?samori\.net$ [NC]
+  RewriteRule ^destinations/abidjan(/|/index\.html)?$ https://www.karibucongo.com/destinations/abidjan/ [R=301,L]
+
   # Canonical host: https://www.samori.net (added 2026-10-19).
   # Scoped to samori.net hostnames only, so karibucongo.com (separate addon-domain
   # root) is never redirected even if it ever inherits this file. Path and query
