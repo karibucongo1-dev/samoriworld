@@ -180,3 +180,24 @@ Finding: the 11 links that lacked `sponsored` are exactly the Amazon links with 
 - The absolute URL works on samori.net. The page also links to `https://www.samori.co.uk/belkin-travelbag/`; if the same file is used on samori.co.uk, the absolute URL would load samori.net's consent script there instead of that site's own. A relative `/consent.js` avoids that.
 
 Its three Belkin affiliate links (Impact, via `belkinuk.evyy.net`) already have `rel="nofollow sponsored noopener"` and `target="_blank"`. I couldn't check the samori.co.uk copy: that site answered with a Cloudflare challenge (HTTP 403).
+
+## Abidjan redirect, 7 Dec 2026
+
+### What changed
+
+`public/.htaccess`: a 301 from samori.net's Abidjan guide to `https://www.karibucongo.com/destinations/abidjan/`. The samori.net page was a duplicate that already canonicalised to Karibu Congo, wasn't in the sitemap, and no other page links to it. The rule sits inside `<IfModule mod_rewrite.c>`, after the GET/HEAD 405 rule and before the canonical-host rules, so `http://samori.net/destinations/abidjan` goes to Karibu Congo in one hop rather than two. It matches `/destinations/abidjan`, `/destinations/abidjan/` and `/destinations/abidjan/index.html` on `samori.net` and `www.samori.net` only; `/destinations/abidjan/images/` is not touched. Nothing else in `.htaccess` changed. `public/destinations/abidjan/` stays in the repo and on the server (deploys are additive); the rule shadows it.
+
+### Checks before deploy
+
+- DEPLOY.md `.htaccess` checks: `Options -Indexes` 1, `REQUEST_METHOD` 1, `Strict-Transport-Security` 1; all four CSP hosts present (`static.localrent.com`, `widget.localrent.com`, `tpo.gg`, `emrld.ltd`).
+- `npm test`: 12 pass, 0 fail.
+- `NEXT_PUBLIC_SITE_URL=https://www.samori.net npm run build`: succeeds; `out/index.html` canonical is `https://www.samori.net/`; `out/.htaccess` contains the new rule; `out/sitemap.xml` has 54 URLs and no Abidjan URL.
+
+### Checks after deploy
+
+```
+curl -sI https://www.samori.net/destinations/abidjan/   # 301, Location: https://www.karibucongo.com/destinations/abidjan/
+curl -sI https://www.samori.net/destinations/abidjan    # same, single hop
+curl -sI http://samori.net/destinations/abidjan/        # same, single hop (not via https://www.samori.net)
+curl -sI https://www.samori.net/destinations/dubai/     # 200 (nothing else affected)
+```
