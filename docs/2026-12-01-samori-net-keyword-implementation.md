@@ -201,3 +201,7 @@ curl -sI https://www.samori.net/destinations/abidjan    # same, single hop
 curl -sI http://samori.net/destinations/abidjan/        # same, single hop (not via https://www.samori.net)
 curl -sI https://www.samori.net/destinations/dubai/     # 200 (nothing else affected)
 ```
+
+## 7 December 2026: Abuja redirected to Karibu Congo
+
+Same treatment as Abidjan: `/destinations/abuja/` duplicated the Karibu Congo guide and already canonicalised to `https://www.karibucongo.com/destinations/abuja/`. A second rule in `public/.htaccess`, after the Abidjan rule and before the canonical-host rules, sends `/destinations/abuja`, `/destinations/abuja/` and `/destinations/abuja/index.html` on either host to Karibu Congo in one 301. Images are not redirected. Tested on local Apache 2.4 before merge; `npm test` 12/12; sitemap unchanged at 54 URLs.
