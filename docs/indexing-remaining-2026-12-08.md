@@ -5,15 +5,15 @@ Request indexing was blocked: "Quota exceeded" on both properties at 02:21. Goog
 10 requests a day per property. The samori.net property (`sc-domain:samori.net`) includes
 shop.samori.net, so shop requests use the same allowance.
 
-Do these on 9 Dec or later: Search Console > URL Inspection > paste the URL > Request indexing.
+The 10:12 scheduled task on 8 Dec covers the URLs marked (10:12). Do the rest on 9 Dec or later: Search Console > URL Inspection > paste the URL > Request indexing.
 Work down each list in order. Stop at the first "Quota exceeded" and carry on the next day.
 
 ## samori.net (property: sc-domain:samori.net)
 
-- [ ] https://www.samori.net/destinations/ (new hub: 27 guides, new title and H1)
-- [ ] https://www.samori.net/destinations/tokyo/ (new title)
-- [ ] https://www.samori.net/destinations/los-angeles/ (new title)
-- [ ] https://www.samori.net/destinations/johannesburg/ (images restored)
+- [ ] (10:12) https://www.samori.net/destinations/ (new hub: 27 guides, new title and H1)
+- [ ] (10:12) https://www.samori.net/destinations/tokyo/ (new title)
+- [ ] (10:12) https://www.samori.net/destinations/los-angeles/ (new title)
+- [ ] (10:12) https://www.samori.net/destinations/johannesburg/ (images restored)
 - [ ] https://www.samori.net/destinations/zanzibar/
 - [ ] https://www.samori.net/destinations/marrakech/
 - [ ] https://www.samori.net/destinations/barcelona/
@@ -30,19 +30,22 @@ Day 2:
 
 ## karibucongo.com (property: https://www.karibucongo.com/)
 
-- [ ] https://www.karibucongo.com/destinations/ (hub: 36 cards, Congo first, new title and H1)
-- [ ] https://www.karibucongo.com/destinations/brazzaville/ (new title)
-- [ ] https://www.karibucongo.com/destinations/lubumbashi/ (new title)
+- [ ] (10:12) https://www.karibucongo.com/destinations/ (hub: 36 cards, Congo first, new title and H1)
+- [ ] (10:12) https://www.karibucongo.com/destinations/brazzaville/ (new title)
+- [ ] (10:12) https://www.karibucongo.com/destinations/lubumbashi/ (new title)
 
 ## Bing Webmaster Tools: done 8 Dec 2026, 02:25
 
 URL Submission accepted all 17 URLs: the 14 samori.net URLs above ("14 URLs submitted successfully")
 and the 3 karibucongo.com URLs ("3 URLs submitted successfully"). The daily quota is 100 per site.
+**Rest of both sitemaps sent 8 Dec, 03:59:** 38 samori.net URLs ("38 URLs submitted successfully") and
+45 karibucongo.com URLs ("45 URLs submitted successfully"). That covers every sitemap URL except
+/about/ and /contact/ on each site. About 48 samori.net and 52 karibucongo.com submissions are left for today.
 Nothing left to do on Bing; check Bing Search Performance at the 30-day re-check.
 
 ## No quota needed
 
-- [ ] Sitemaps > resubmit `sitemap.xml` on both properties (optional; the URL list is unchanged).
+- [x] Sitemaps > resubmitted `sitemap.xml` on both properties, 8 Dec 04:01 ("Sitemap submitted successfully").
 
 ## Re-check dates
 

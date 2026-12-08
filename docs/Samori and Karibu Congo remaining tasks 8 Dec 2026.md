@@ -12,24 +12,35 @@ Combines the 7 Dec evening list with tonight's destinations work. Items done ton
 - **Shipped:** branch seo/destinations-hubs (10 commits), merged, deployed to both sites, checked live. Manifest commit 6e24f48 pushed. Report in `docs/2026-12-08-destinations-hubs.md`.
 - **Bing:** URL Submission accepted all 17 URLs (14 samori.net, 3 karibucongo.com). This also confirms karibucongo.com is verified in Bing Webmaster Tools (old item 13 is done).
 
+### Karibu Congo YouTube
+- **Kafumbu Falls** (WCKnKKt-DmA, the only video whose title or description mentions Kafumbu): new description saved 8 Dec 03:04 and checked on the public page.
+- **Spelling rule (from you):** local spelling first, colonial or paper spelling once at most, only where it helps search. Ngandajika, not Gandajika; Muanda, not Moanda. Apply to all videos and pages.
+- **Spelling check (8 Dec 04:20):** checked all 56 titles and descriptions plus the 6 French descriptions for colonial names (Moanda, Gandajika, Léopoldville, Élisabethville, Stanleyville, Coquilhatville, Jadotville, Bakwanga, Luluabourg, Thysville, Bas-Congo, Zaïre and others). No fixes needed. The only hit is Kafumbu Falls' one deliberate mention: "close to Ngandajika (Gandajika on official maps)".
+- **Language clean-up (8 Dec):** all 56 videos now have a video language. 49 are English only and 7 are English + French.
+  - **Wrong languages removed.** These were YouTube's automatic subtitles: Zulu, Japanese, Arabic, German, Portuguese, Russian and Punjabi.
+  - **Dub drafts deleted.** No auto dubs are left. "Allow automatic dubbing" is off in channel settings.
+  - **French kept on 7 videos.** Their titles are now English and their descriptions stay French: Kinshasa top 12, Inga Falls, Tembo Falls, Liboke, RN4 Kisangani–Bunia, DR Congo in Houston and Hilton Brazzaville. Hilton had no French title before, so its French title just repeats the English one.
+  - **English (United Kingdom) set on 17 videos** that had no language. "Make this the default for my channel" was left unticked.
+
 ### shop.samori.net (start of session)
 - **"Blocked by robots.txt" (6):** all Shopify system URLs. Nothing to do.
 - **/collections/bags:** new SEO title and intro saved and checked live. Indexing request hit the daily quota.
 
 ## Scheduled
-- **8 Dec 2026, 10:12 London:** request indexing for samori.net/destinations/singapore/ and shop.samori.co.uk/products/logitech-mk270-wireless-keyboard-mouse-combo. Runs on samori-lab15, so the desktop app must be open.
+- **8 Dec 2026, 10:12 London:** request indexing for 9 URLs (updated 02:31): samori.net Singapore, /destinations/, Tokyo, Los Angeles, Johannesburg; karibucongo.com /destinations/, Brazzaville, Lubumbashi; shop.samori.co.uk Logitech MK270. Runs on samori-lab15, so the desktop app must be open. It lists anything still pending.
 - **13 Dec 2026, 10:07:** Inga Falls 7-day check.
+- **15 Dec 2026, 10:19:** Search Console video indexing check (read only). Covers the Videos report, sitemap status and URL Inspection on both /destinations/ hubs, for karibucongo.com and samori.net.
 - **1 Jan 2027, 09:31:** monthly Search Console check.
 - **5 Jan 2027, 10:07:** Karibu Congo 28-day check.
 
 ## Google indexing requests still to do (daily quota)
 About 10 a day per property. shop.samori.net counts under the samori.net property. Stop at the first "Quota exceeded" and carry on the next day.
 
-samori.net (sc-domain:samori.net), the scheduled Singapore request included:
-- [ ] /destinations/ (new hub)
-- [ ] /destinations/tokyo/
-- [ ] /destinations/los-angeles/
-- [ ] /destinations/johannesburg/
+samori.net (items marked 10:12 are in this morning's scheduled task):
+- [ ] /destinations/ (new hub) (10:12)
+- [ ] /destinations/tokyo/ (10:12)
+- [ ] /destinations/los-angeles/ (10:12)
+- [ ] /destinations/johannesburg/ (10:12)
 - [ ] /destinations/zanzibar/
 - [ ] /destinations/marrakech/
 - [ ] /destinations/barcelona/
@@ -42,7 +53,7 @@ samori.net (sc-domain:samori.net), the scheduled Singapore request included:
 - [ ] /destinations/brazzaville/
 - [ ] shop.samori.net/collections/bags
 
-karibucongo.com (https://www.karibucongo.com/):
+karibucongo.com (https://www.karibucongo.com/), all 3 in the 10:12 task:
 - [ ] /destinations/
 - [ ] /destinations/brazzaville/
 - [ ] /destinations/lubumbashi/
@@ -51,11 +62,11 @@ shop.samori.co.uk: Logitech MK270 (already in the 10:12 scheduled task).
 
 ## Waiting on you
 1. **Commit the notes:** put this file and `indexing-remaining-2026-12-08.md` in `docs/` in the Codespace and commit them.
-2. **Switch Chrome to the Karibu Congo channel.** YouTube Studio opens as Samori Systems. Profile picture → Switch account → Karibu Congo, then tell me.
+2. ~~Switch Chrome to the Karibu Congo channel.~~ Done 8 Dec, 03:00.
 3. **Shop Product schema "offers" error** (Osmo 7, Mic Mini 2S): remove the Product schema from the theme, or leave it. I recommend not adding a price, because none is shown on the page.
 4. Optional: remove the Tracfone to Galaxy A37 redirect (and maybe Apple cable to Anker). Google may treat a redirect to an unrelated product as a soft 404.
 5. Optional: a samori.co.uk Logitech MK270 guide (who it suits; MK270 vs MK295 and MK540), linked from the shop listing, if the request doesn't get it indexed.
-6. Turn off automatic dubbing in the YouTube Studio iPhone app. Draft dubs are on new uploads (Aqua Splash Short) and on Inga Falls, Tembo Falls and Kinshasa top 12. None are live.
+6. ~~Turn off automatic dubbing~~ Done 8 Dec: the channel setting is off and all dub drafts are deleted. If YouTube adds new drafts to a future upload, check the iPhone app's own setting.
 7. Liboke video: confirm the two guessed facts.
 8. Kinshasa hotel guide: tell me what needs fixing (source `src/lib/hotel-guides.ts`; change goes branch, build, PR).
 9. 15 luxury hotels video: each hotel's timestamp, for chapters.
@@ -68,10 +79,8 @@ shop.samori.co.uk: Logitech MK270 (already in the 10:12 scheduled task).
 
 ## I'll do next
 - The Google indexing requests above, as soon as the quota allows.
-- Once Chrome is on Karibu Congo: find which videos mention Kafumbu and show you the description edits before saving. Line to use:
-  > Kafumbu Falls – near the town of Kafumbu, close to Ngandajika (Gandajika), Lomami province, DR Congo.
-- Check language settings and translations on the 40 videos not yet checked (13 of 53 done).
-- Schedule the Search Console VideoObject indexing check for 13 to 20 Dec.
+- ~~Check language settings and translations~~ Done 8 Dec: all 56 videos checked.
+- ~~Schedule the Search Console VideoObject indexing check~~ Scheduled for 15 Dec, 10:19.
 
 ## In about a week
 - Check that the requested pages are indexed and that the redirect counts are falling (samori.co.uk, shop, samori.net).
