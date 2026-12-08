@@ -22,6 +22,8 @@ Combines the 7 Dec evening list with tonight's destinations work. Items done ton
   - **French kept on 7 videos.** Their titles are now English and their descriptions stay French: Kinshasa top 12, Inga Falls, Tembo Falls, Liboke, RN4 Kisangani–Bunia, DR Congo in Houston and Hilton Brazzaville. Hilton had no French title before, so its French title just repeats the English one.
   - **English (United Kingdom) set on 17 videos** that had no language. "Make this the default for my channel" was left unticked.
 
+- **Home tab (8 Dec 04:45):** the Hilton Brazzaville Short (lELuKTC331Y) is now the featured video for returning subscribers; Kinshasa top 12 stays as the trailer for non-subscribers. "For You" can't be set to show a chosen video: YouTube only lets you pick content types and how recent. New public playlist "Brazzaville and Republic of Congo" (Hilton Brazzaville, Odzala-Kokoua, Welcome To Brazzaville) added as a Home row, second after Kinshasa Travel Guide.
+
 ### shop.samori.net (start of session)
 - **"Blocked by robots.txt" (6):** all Shopify system URLs. Nothing to do.
 - **/collections/bags:** new SEO title and intro saved and checked live. Indexing request hit the daily quota.
@@ -67,9 +69,9 @@ shop.samori.co.uk: Logitech MK270 (already in the 10:12 scheduled task).
 4. Optional: remove the Tracfone to Galaxy A37 redirect (and maybe Apple cable to Anker). Google may treat a redirect to an unrelated product as a soft 404.
 5. Optional: a samori.co.uk Logitech MK270 guide (who it suits; MK270 vs MK295 and MK540), linked from the shop listing, if the request doesn't get it indexed.
 6. ~~Turn off automatic dubbing~~ Done 8 Dec: the channel setting is off and all dub drafts are deleted. If YouTube adds new drafts to a future upload, check the iPhone app's own setting.
-7. Liboke video: confirm the two guessed facts.
+7. ~~Liboke video: confirm the two guessed facts.~~ Done 8 Dec 04:23 (QVt1h8yas64). New title "How to cook Liboke in Kinshasa | Poka fish steamed in banana leaves" (English and French). The new descriptions in both languages say it is poka, not the usual ngolo (catfish), filmed in the Kinkole area of Kinshasa. Old title for rollback: "How to cook Liboke | Fresh river fish steamed in Banana leaves".
 8. Kinshasa hotel guide: tell me what needs fixing (source `src/lib/hotel-guides.ts`; change goes branch, build, PR).
-9. 15 luxury hotels video: each hotel's timestamp, for chapters.
+9. ~~15 luxury hotels video: each hotel's timestamp, for chapters.~~ Done 8 Dec 04:28 (wrdUcxPV5fg). 17 chapters, timed from the auto captions, replace the plain list in the description: intro, hotels 15 to 2, "Coming soon" at 21:03, Hilton at 21:40. #9 is Kertel Suites (the captions misheard it as "Kempinski").
 10. Tech Shorts on the travel channel (Belkin UltraCharge, Belkin Boostcharge, Stover duffel): leave them, or list them for re-uploading to Samori Systems.
 11. Play the Inga Falls captions to check them.
 12. Ad campaign decision.
