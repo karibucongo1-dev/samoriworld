@@ -26,6 +26,9 @@ Branch `seo/destinations-hubs`, from `main` at 1562a9c. Implements the days 1–
 5. `a740d42` Karibu Congo hub: Congo-only, grouped by country.
 6. `8828dc8` Brazzaville and Lubumbashi titles (Karibu Congo).
 7. `0b06d5a` Karibu Congo hub: CSS class fix.
+8. `674bc09` Karibu Congo hub reworked after the owner's correction (8 Dec): Karibu Congo covers the two
+   Congos and Africa, so all destinations stay on the hub, with the Congo groups first. Replaces the
+   Congo-only layout of step 5.
 
 ## Before and after
 
@@ -37,9 +40,10 @@ Branch `seo/destinations-hubs`, from `main` at 1562a9c. Implements the days 1–
 | | cards | 16 | 27, in 6 region groups |
 | samori.net /destinations/tokyo/ | title | Tokyo Destination Guide | Tokyo Travel Guide — What to See & Where to Stay |
 | samori.net /destinations/los-angeles/ | title | Los Angeles Destination Guide | Los Angeles Travel Guide — Hollywood & Where to Stay |
-| karibucongo.com /destinations/ | title | Destinations \| Karibu Congo | Congo Destinations: DRC & Republic of Congo Guides \| Karibu Congo |
-| | description | Flights, neighborhoods, things to do… one guide per destination. | Guides to Kinshasa, Brazzaville, Pointe-Noire, Lubumbashi and Muanda, plus Odzala-Kokoua, Conkouati-Douli and Garamba national parks, across the DRC and Republic of Congo. |
-| | H1 | Destination Guides | Congo Destination Guides |
+| karibucongo.com /destinations/ | title | Destinations \| Karibu Congo | Congo & Africa Travel Guides: Kinshasa, Zanzibar & More \| Karibu Congo |
+| | description | Flights, neighborhoods, things to do… one guide per destination. | Guides to Kinshasa, Brazzaville, Pointe-Noire and the Congo's national parks, plus Kenya, Zanzibar, Johannesburg, Marrakech and more across Africa. |
+| | H1 | Destination Guides | Congo and Africa Destination Guides |
+| | cards | 33, one grid | 36 in 5 groups: DRC (8), Republic of the Congo (4), Across Africa (7), Indian Ocean islands (3), Further afield (14) |
 | | cards | 33 (9 Congo, 24 global) | 12 Congo (8 DRC, 4 Republic of the Congo) + one link to samori.net |
 | karibucongo.com /destinations/brazzaville/ | title | Brazzaville Destination Guide | Brazzaville Travel Guide, Republic of Congo |
 | karibucongo.com /destinations/lubumbashi/ | title | Lubumbashi Destination Guide | Lubumbashi Travel Guide, DRC |
@@ -52,8 +56,9 @@ beaches section, so the title names what it does cover (Hollywood, where to stay
 - `npm test`: pass (includes the 3 new hub tests).
 - `NEXT_PUBLIC_SITE_URL=https://www.samori.net npm run build`: pass. `out/sitemap.xml` still has 54 URLs.
 - `out/destinations/index.html`: 27 guide links, ItemList JSON-LD, 4 where-to-stay links (London, Doha, Dubai, Kenya).
-- Headless render of both hubs: no broken images on samori.net. On Karibu Congo the Kinshasa card uses an
-  absolute karibucongo.com URL (unchanged), which the sandbox could not reach.
+- Headless render of both hubs: no broken images on samori.net. On Karibu Congo 6 cards use absolute
+  karibucongo.com image URLs (unchanged from the original page); each file exists in `karibucongo/site/`, the
+  sandbox just could not reach the live host. 36 cards, no 4xx responses.
 - Karibu Congo client navigation: the home page loads the Next.js runtime, but clicking Destinations on the
   live site does a full page load, so the hand-edited HTML is what visitors see (the stale `index.txt` is
   not used). Checked on 8 Dec 2026.
@@ -70,7 +75,7 @@ samori.net Congo pages compared with Karibu Congo (share of the samori.net page'
 the Karibu Congo page): Kinshasa 75%, Brazzaville 86%, Pointe-Noire 86%, Muanda 85%, Conkouati 92%. The
 Karibu Congo pages are longer for Kinshasa, Pointe-Noire and Muanda. No canonical change yet.
 
-Abidjan and Abuja stay on Karibu Congo, now off its hub grid; their samori.net URLs still redirect.
+Abidjan and Abuja stay on the Karibu Congo hub under Across Africa; their samori.net URLs still redirect.
 
 ## Deploy notes
 
