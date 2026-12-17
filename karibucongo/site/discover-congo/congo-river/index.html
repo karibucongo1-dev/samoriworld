@@ -37,6 +37,29 @@
   })();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.karibucongo.com/"}, {"@type": "ListItem", "position": 2, "name": "Discover Congo", "item": "https://www.karibucongo.com/discover-congo/"}, {"@type": "ListItem", "position": 3, "name": "Congo River", "item": "https://www.karibucongo.com/discover-congo/congo-river/"}]}</script>
+<style>.kc-vids{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:1.5rem}.kc-vids figure{flex:1 1 300px;max-width:40rem;min-width:0}.kc-vids figure.short{flex:0 1 300px}.kc-vid{position:relative;aspect-ratio:16/9;border-radius:1rem;overflow:hidden;background:#18181b}.short .kc-vid{aspect-ratio:9/16}.kc-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.kc-vid [data-kc-video-note]{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:.6rem;padding:1rem;text-align:center;color:#fff;font-size:.875rem}.kc-vid button{background:none;border:0;font:inherit;cursor:pointer}.kc-vid button,.kc-vid [data-kc-video-note] a{color:inherit;text-decoration:underline}.kc-vids figcaption{margin-top:.6rem;font-size:.875rem;color:var(--body)}</style>
+<!-- YouTube videos - load only after the visitor accepts cookies via consent.js -->
+<script>
+(function () {
+  var tries = 0;
+  function load() {
+    var v = document.querySelectorAll('iframe[data-kc-video]');
+    for (var i = 0; i < v.length; i++) {
+      var note = v[i].parentNode.querySelector('[data-kc-video-note]');
+      if (note) note.parentNode.removeChild(note);
+      v[i].src = v[i].getAttribute('data-kc-video');
+      v[i].hidden = false;
+    }
+  }
+  function check() {
+    var c = window.samoriConsent;
+    if (c && c.status && c.status() === 'granted') { load(); return; }
+    if (++tries > 1800) return;
+    setTimeout(check, 1000);
+  }
+  check();
+})();
+</script>
 </head>
 <body>
 <header class="top">
@@ -64,12 +87,32 @@
 <div class="prose"><p><strong>Kinshasa, DRC.</strong> The capital sits on the riverbank, facing Brazzaville, capital of the Republic of the Congo, on the other side. See the <a href="/destinations/kinshasa/">Kinshasa travel guide</a> and the <a href="/destinations/brazzaville/">Brazzaville guide</a>.</p><p><strong>Muanda, DRC.</strong> In Kongo Central province the river reaches the sea. See the <a href="/destinations/muanda/">Muanda travel guide</a>.</p></div><div class="grid g2"><div class="card"><div class="im"><img src="/destinations/muanda/images/rock-jetty.jpg" alt="Rock jetty reaching into the Congo River estuary" loading="lazy"></div><div class="bd"><h3 class="solo">The estuary</h3><p>Where the river widens towards the Atlantic.</p></div></div><div class="card"><div class="im"><img src="/destinations/muanda/images/estuary-island.jpg" alt="Small island community in the Congo River estuary" loading="lazy"></div><div class="bd"><h3 class="solo">Island life</h3><p>A small community on an island in the estuary.</p></div></div></div>
 </section>
 <section class="wrap pad">
+<h2 class="h">Kinshasa and Brazzaville</h2>
+<div class="prose"><p>The Congo River separates two capital cities: <a href="/destinations/kinshasa/">Kinshasa</a> in the DRC and <a href="/destinations/brazzaville/">Brazzaville</a> in the Republic of the Congo. Fast boats cross between them from Beach Ngobila, the river port in Kinshasa where the state transport company ONATRA operates. It is an international border, so you need your passport, a visa for the country you are entering and a yellow fever certificate.</p><p>GOV.UK reports that the ferry stops running in the late afternoon and does not run on Sundays, that it may be cancelled in bad weather, and that the river border crossing can close without warning (checked November 2026). It also reports that boats and ferries on the DRC’s rivers and lakes are poorly maintained and often overloaded. Confirm sailings, fares and border formalities locally before you plan around the crossing.</p></div>
+</section>
+<section class="wrap pad">
+<h2 class="h">Cruises and dining</h2>
+<div class="prose"><p><a href="https://www.lemajestic-river.com/" rel="noopener">Majestic River</a> is a restaurant on a boat in Kinshasa, looking across the water to Brazzaville. It also offers private cruises on request.</p><p>The Congo River safari cruise is a separate trip, operated by ONATRA. Ask locally whether either cruise is running, and confirm the details before you go.</p><p>Both appear in our Kinshasa video: <a href="https://www.youtube.com/watch?v=ijt3WqZX35c&amp;t=376s" rel="noopener">Majestic River at 6:16</a> and <a href="https://www.youtube.com/watch?v=ijt3WqZX35c&amp;t=455s" rel="noopener">the Congo River safari cruise at 7:35</a> (links open YouTube).</p></div><div class="kc-vids"><figure><div class="kc-vid"><p data-kc-video-note>This video is hosted by YouTube and loads only if you accept cookies. <button type="button" onclick="window.samoriConsent&amp;&amp;samoriConsent.open()">Cookie settings</button> <a href="https://www.youtube.com/watch?v=ijt3WqZX35c" rel="noopener">Watch on YouTube</a></p><iframe hidden data-kc-video="https://www.youtube-nocookie.com/embed/ijt3WqZX35c" title="Kinshasa, DR Congo: Top 12 Places to Visit | Karibu Congo" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>Kinshasa, DR Congo: Top 12 Places to Visit | Karibu Congo</figcaption></figure></div>
+</section>
+<section class="wrap pad">
+<h2 class="h">Kinkole fish market and liboke</h2>
+<div class="prose"><p>Kinkole, in the commune of N’sele in the east of Kinshasa, is known for its riverside market, where fresh river fish is sold and pirogues (dugout canoes) line the bank.</p><p>It is a good place to learn about liboke: fish wrapped in banana leaves and steamed. Our video, filmed in the Kinkole area, uses a fish called poka. Ngolo (catfish) is the more usual choice.</p></div><div class="kc-vids"><figure><div class="kc-vid"><p data-kc-video-note>This video is hosted by YouTube and loads only if you accept cookies. <button type="button" onclick="window.samoriConsent&amp;&amp;samoriConsent.open()">Cookie settings</button> <a href="https://www.youtube.com/watch?v=QVt1h8yas64" rel="noopener">Watch on YouTube</a></p><iframe hidden data-kc-video="https://www.youtube-nocookie.com/embed/QVt1h8yas64" title="How to cook Liboke in Kinshasa | Poka fish steamed in banana leaves" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>How to cook Liboke in Kinshasa | Poka fish steamed in banana leaves</figcaption></figure></div>
+</section>
+<section class="wrap pad">
+<h2 class="h">Beating Kinshasa traffic by river</h2>
+<div class="prose"><p>In April 2025 ONATRA launched passenger boats between Beach Ngobila and Maluku, on the eastern edge of Kinshasa, to ease the city’s road congestion, <a href="https://www.radiookapi.net/2025/04/23/actualite/societe/lonatra-lance-des-navettes-fluviales-entre-le-beach-ngobila-et-le-port" rel="noopener">Radio Okapi reported</a> (in French). The river can be a useful alternative to the road at rush hour.</p><p>Services may have changed since the launch. Check at Beach Ngobila that the boats are running, and confirm times and fares there.</p></div>
+</section>
+<section class="wrap pad">
+<h2 class="h">Rapids and waterfalls on video</h2>
+<div class="prose"><p>Below Kinshasa the river drops towards the Atlantic through a long series of rapids, including Inga. The second video covers ten waterfalls and rapids in and around the DRC, including <a href="/discover-congo/zongo-falls/">Zongo Falls</a>.</p></div><div class="kc-vids"><figure><div class="kc-vid"><p data-kc-video-note>This video is hosted by YouTube and loads only if you accept cookies. <button type="button" onclick="window.samoriConsent&amp;&amp;samoriConsent.open()">Cookie settings</button> <a href="https://www.youtube.com/watch?v=awmwo47BGNc" rel="noopener">Watch on YouTube</a></p><iframe hidden data-kc-video="https://www.youtube-nocookie.com/embed/awmwo47BGNc" title="Inga Falls, DR Congo: World&#x27;s Largest Rapids by Flow Rate" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>Inga Falls, DR Congo: World&#x27;s Largest Rapids by Flow Rate</figcaption></figure><figure><div class="kc-vid"><p data-kc-video-note>This video is hosted by YouTube and loads only if you accept cookies. <button type="button" onclick="window.samoriConsent&amp;&amp;samoriConsent.open()">Cookie settings</button> <a href="https://www.youtube.com/watch?v=WcpoeccjwOE" rel="noopener">Watch on YouTube</a></p><iframe hidden data-kc-video="https://www.youtube-nocookie.com/embed/WcpoeccjwOE" title="10 Waterfalls and Rapids of the Congo | Zongo, Boyoma &amp; Inga" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><figcaption>10 Waterfalls and Rapids of the Congo | Zongo, Boyoma &amp; Inga</figcaption></figure></div>
+</section>
+<section class="wrap pad">
 <h2 class="h">Before you go</h2>
 <div class="prose"><p>Boat trips, border crossings and entry rules change often. Confirm them locally and check your government’s current travel advice for both countries before you travel. For the forest around the river, read the <a href="/discover-congo/congo-basin/">Congo Basin guide</a>.</p></div>
 </section>
 <section class="wrap pad">
 <h2 class="h">Sources and further reading</h2>
-<ul class="src"><li><a href="https://en.wikipedia.org/wiki/Congo_River">Wikipedia: Congo River</a></li><li><a href="https://www.livescience.com/congo-river.html">Live Science: The Congo River basin</a></li></ul><p class="note">Facts checked against these sources on 17 December 2026.</p>
+<ul class="src"><li><a href="https://en.wikipedia.org/wiki/Congo_River">Wikipedia: Congo River</a></li><li><a href="https://www.livescience.com/congo-river.html">Live Science: The Congo River basin</a></li><li><a href="https://www.radiookapi.net/2025/04/23/actualite/societe/lonatra-lance-des-navettes-fluviales-entre-le-beach-ngobila-et-le-port">Radio Okapi: ONATRA river shuttles, April 2025 (in French)</a></li><li><a href="https://www.lemajestic-river.com/">Majestic River</a></li><li><a href="https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo">GOV.UK: DRC travel advice</a> (ferry and border cautions, checked November 2026)</li></ul><p class="note">River facts, Radio Okapi and Majestic River checked on 17 December 2026. Details of the safari cruise, Kinkole and liboke come from Karibu Congo’s own local knowledge.</p>
 </section>
 </main>
 
