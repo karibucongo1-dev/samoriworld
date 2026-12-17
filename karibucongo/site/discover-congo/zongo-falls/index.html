@@ -15,9 +15,29 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.karibucongo.com/discover-congo/zongo-falls/images/og-zongo-falls.jpg">
 <link rel="stylesheet" href="/discover-congo/zongo-falls/zongo-falls.css">
-<!-- Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-K4704FKCCG"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-K4704FKCCG');</script>
+<!-- Google tag (gtag.js) - loads only after the visitor accepts cookies via consent.js -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function(){
+    var loaded = false, tries = 0;
+    function loadGA(){
+      if (loaded) return; loaded = true;
+      var s = document.createElement('script'); s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-K4704FKCCG';
+      document.head.appendChild(s);
+      gtag('js', new Date());
+      gtag('config', 'G-K4704FKCCG');
+    }
+    function check(){
+      var c = window.samoriConsent, st = (c && c.status) ? c.status() : null;
+      if (st === 'granted') { loadGA(); return; }
+      if (++tries > 1800) return;
+      setTimeout(check, 1000);
+    }
+    check();
+  })();
+</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.karibucongo.com/"},{"@type":"ListItem","position":2,"name":"Discover Congo","item":"https://www.karibucongo.com/discover-congo/"},{"@type":"ListItem","position":3,"name":"Zongo Falls","item":"https://www.karibucongo.com/discover-congo/zongo-falls/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Zongo Falls Day Trip from Kinshasa","description":"Zongo Falls on the Inkisi River, about 130 km from Kinshasa in the Democratic Republic of the Congo: the falls, things to do, where to eat and stay, and how to plan the trip.","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.karibucongo.com/discover-congo/zongo-falls/"},"url":"https://www.karibucongo.com/discover-congo/zongo-falls/","inLanguage":"en","image":"https://www.karibucongo.com/discover-congo/zongo-falls/images/og-zongo-falls.jpg","author":{"@type":"Organization","name":"Karibu Congo"},"publisher":{"@type":"Organization","name":"Karibu Congo"},"datePublished":"2026-11-06","dateModified":"2026-11-06"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -29,13 +49,31 @@
 {"@type":"Question","name":"When is the best time to visit Zongo Falls?","acceptedAnswer":{"@type":"Answer","text":"The falls are at their fullest and loudest in the rainy season, with January often recommended, but the road is harder then. In the dry season the water is lower and the track easier."}},
 {"@type":"Question","name":"Is there somewhere to eat or stay at Zongo Falls?","acceptedAnswer":{"@type":"Answer","text":"Yes. Seli Safari Resort sits on the Inkisi River beside the falls, with a restaurant, a pool and chalets, villas and bungalows. Book ahead, especially at weekends."}}
 ]}</script>
-<script data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
+<!-- Travelpayouts and the YouTube video - load only after the visitor accepts cookies via consent.js -->
+<script>
 (function () {
-  var script = document.createElement("script");
-  script.async = 1;
-  script.setAttribute("data-cmp-ab","2");
-  script.src = 'https://emrld.ltd/NTUxNzE3.js?t=551717';
-  document.head.appendChild(script);
+  var tries = 0;
+  function load() {
+    var s = document.createElement('script');
+    s.async = true;
+    s.setAttribute('data-cmp-ab', '2');
+    s.src = 'https://emrld.ltd/NTUxNzE3.js?t=551717';
+    document.head.appendChild(s);
+    var v = document.querySelectorAll('iframe[data-kc-video]');
+    for (var i = 0; i < v.length; i++) {
+      var note = v[i].parentNode.querySelector('[data-kc-video-note]');
+      if (note) note.parentNode.removeChild(note);
+      v[i].src = v[i].getAttribute('data-kc-video');
+      v[i].hidden = false;
+    }
+  }
+  function check() {
+    var c = window.samoriConsent;
+    if (c && c.status && c.status() === 'granted') { load(); return; }
+    if (++tries > 1800) return;
+    setTimeout(check, 1000);
+  }
+  check();
 })();
 </script><script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Zongo Falls, Congo","description":"A short Karibu Congo video of Zongo Falls, widely considered one of the Democratic Republic of the Congo's top natural attractions, with heavy spray from the falls.","thumbnailUrl":["https://i.ytimg.com/vi/svsX8axowBE/hqdefault.jpg"],"uploadDate":"2026-03-27T19:14:37-07:00","duration":"PT1M42S","embedUrl":"https://www.youtube-nocookie.com/embed/svsX8axowBE","contentUrl":"https://www.youtube.com/watch?v=svsX8axowBE","publisher":{"@type":"Organization","name":"Karibu Congo","url":"https://www.karibucongo.com/"}}</script>
 </head>
@@ -219,7 +257,7 @@
 <details><summary>Is there somewhere to eat or stay at Zongo Falls?</summary><p>Yes. Seli Safari Resort sits on the Inkisi River beside the falls, with a restaurant, a pool and chalets, villas and bungalows. Book ahead, especially at weekends.</p></details>
 </div>
 <h2 class="h">Watch the video</h2>
-<div style="position:relative;aspect-ratio:9/16;width:100%;max-width:340px;margin:1rem 0;border-radius:12px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/svsX8axowBE" title="Zongo Falls, Congo (Karibu Congo Short)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;aspect-ratio:9/16;width:100%;max-width:340px;margin:1rem 0;border-radius:12px;overflow:hidden;background:#000"><p data-kc-video-note style="position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:.75rem;padding:1.25rem;text-align:center;color:#fff;font-size:.9375rem">This video is hosted by YouTube and loads only if you accept cookies. <button type="button" onclick="window.samoriConsent&amp;&amp;samoriConsent.open()" style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer">Cookie settings</button> <a href="https://www.youtube.com/watch?v=svsX8axowBE" rel="noopener" style="color:inherit;text-decoration:underline">Watch on YouTube</a></p><iframe hidden data-kc-video="https://www.youtube-nocookie.com/embed/svsX8axowBE" title="Zongo Falls, Congo (Karibu Congo Short)" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <p class="note">Short video of Zongo Falls from Karibu Congo. <a href="https://www.youtube.com/watch?v=WcpoeccjwOE" rel="noopener">See Zongo among ten Congo waterfalls</a>.</p>
 
 <h2 class="h">Sources and further reading</h2>
@@ -249,5 +287,39 @@
 <!-- kc-related -->
 <section style="max-width:1152px;margin:0 auto;padding:8px 24px 56px"><h2 style="font-size:22px;font-weight:700;margin:0 0 16px">Also in Congo</h2><ul style="list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><li style="margin:0"><a href="/destinations/kinshasa/" style="display:block;padding:14px 16px;border:1px solid rgba(113,113,122,.35);border-radius:12px;color:#0d9488;font-weight:600;text-decoration:none;font-size:15px;line-height:1.35">Kinshasa Destination Guide</a></li><li style="margin:0"><a href="/destinations/brazzaville/" style="display:block;padding:14px 16px;border:1px solid rgba(113,113,122,.35);border-radius:12px;color:#0d9488;font-weight:600;text-decoration:none;font-size:15px;line-height:1.35">Brazzaville Destination Guide</a></li><li style="margin:0"><a href="/destinations/pointe-noire/" style="display:block;padding:14px 16px;border:1px solid rgba(113,113,122,.35);border-radius:12px;color:#0d9488;font-weight:600;text-decoration:none;font-size:15px;line-height:1.35">Pointe-Noire Destination Guide</a></li><li style="margin:0"><a href="/discover-congo/odzala-kokoua/" style="display:block;padding:14px 16px;border:1px solid rgba(113,113,122,.35);border-radius:12px;color:#0d9488;font-weight:600;text-decoration:none;font-size:15px;line-height:1.35">Odzala-Kokoua National Park Guide</a></li></ul></section>
 </main>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div>
+<a class="logo" href="/">Karibu <span>Congo</span></a>
+<p class="about">Flights, hotels, car rental and real guides to the Republic of Congo and the Democratic Republic of the Congo.</p>
+</div>
+<div>
+<h3>Quick Links</h3>
+<nav>
+<a href="/flights/">Flights</a>
+<a href="/hotels/">Hotels</a>
+<a href="/car-rental/">Car Rental</a>
+<a href="/things-to-do/">Things to Do</a>
+<a href="/esim/">eSIM</a>
+</nav>
+</div>
+<div>
+<h3>Explore</h3>
+<nav>
+<a href="/destinations/">Destinations</a>
+<a href="/discover-congo/">Discover Congo</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy/">Privacy</a>
+</nav>
+</div>
+</div>
+<p class="copy">© Karibu Congo</p>
+</div>
+</footer>
+
+<script src="/consent.js" defer></script>
 </body>
 </html>
