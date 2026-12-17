@@ -421,7 +421,7 @@ a9c40b6b3aa8e6e5c69f10a79d5909c2bdef58fd9a82ea48c497999cdcd73a01  ./destinations
 f0a44af44c6be53532e504bd8be7673691f6b2dcc987a52d0e5f040aba62d00b  ./destinations/kinshasa/__next._full.txt
 a615f1bb1c7da9a9daa062ca661cf5b9d7edd8f58b0183461229efba33da3a0c  ./destinations/kinshasa/__next._tree.txt
 ecf510fd3f8b7c6188be977bf835293831e6c4bc5f1a06e4b147318ca6ec0078  ./destinations/kinshasa/__next.destinations.kinshasa.__PAGE__.txt
-0f8c9872f12520f5900ed7d936361fd9894e4cf2fb6f2c9b2f471de4c602df1b  ./destinations/kinshasa/index.html
+2b22c30a71a37936faa41883aeaf8869c358dde829039f3c2015ebc996172ef9  ./destinations/kinshasa/index.html
 f0a44af44c6be53532e504bd8be7673691f6b2dcc987a52d0e5f040aba62d00b  ./destinations/kinshasa/index.txt
 979e6c5a09f138db84ab0e25c8cb18cb31ef3f00b8189b1c5b0a528627ab526f  ./destinations/kuala-lumpur/images/central-market-facade.jpg
 90385dbf0066c56e3e7107345c5a805b806724c47e6cce48791816b69fbdfd3e  ./destinations/kuala-lumpur/images/central-market-interior.jpg
@@ -824,8 +824,8 @@ da7152a4f248ccc958ec796c1262fcc80f16bc744f9871d711b247b7c4acc3ba  ./discover-con
 83dc2b594b039e832cfdabff799e89ad70c3c33eb52681f78c5185b17b8b37bd  ./discover-congo/bombo-lumene/images/savanna-birds.webp
 223045f5efe3fdc05faf968d6c4d4bf6f08aa63e91341fa7269c667684036761  ./discover-congo/bombo-lumene/index.html
 1502bd9491bcb19d3c65e100b0d16b5ed77e7fa01b7dcbde19af0d15e8dd5f3b  ./discover-congo/brazzaville/index.html
-477cef7e209cbba32d3e84c4c4bbed2b9da81538c70349db94f70d5f4dc1fe5a  ./discover-congo/congo-basin/index.html
-93868834636ee169ebb994e50b53e15ca4835647bac0eea2bcc80eefcfe15e12  ./discover-congo/congo-river/index.html
+8c13b1d325db202f5523c65f5cb4634f313c9afd4361bd6c08ff18e554bb3768  ./discover-congo/congo-basin/index.html
+e3d2a4346a32e9f310f8067f61bfcbb53ecadf923b38bc05d2be5335be675be7  ./discover-congo/congo-river/index.html
 3ea3a4e24312948d33ea1f1549df45a84fb9d765298c65cf50ba5c4eb46c60b0  ./discover-congo/conkouati/conkouati.css
 d89d6260f35fc28a77b516be50f22a9fcd9d50d980c4881a23d7741043c5b5bc  ./discover-congo/conkouati/images/boat-trip.jpg
 ea2591dda67922899c54830d79bd9a54769c88493744cde3f43e10add6c0fc80  ./discover-congo/conkouati/images/boat-trip.webp
