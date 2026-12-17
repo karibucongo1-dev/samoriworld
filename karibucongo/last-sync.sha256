@@ -824,6 +824,8 @@ da7152a4f248ccc958ec796c1262fcc80f16bc744f9871d711b247b7c4acc3ba  ./discover-con
 83dc2b594b039e832cfdabff799e89ad70c3c33eb52681f78c5185b17b8b37bd  ./discover-congo/bombo-lumene/images/savanna-birds.webp
 223045f5efe3fdc05faf968d6c4d4bf6f08aa63e91341fa7269c667684036761  ./discover-congo/bombo-lumene/index.html
 1502bd9491bcb19d3c65e100b0d16b5ed77e7fa01b7dcbde19af0d15e8dd5f3b  ./discover-congo/brazzaville/index.html
+477cef7e209cbba32d3e84c4c4bbed2b9da81538c70349db94f70d5f4dc1fe5a  ./discover-congo/congo-basin/index.html
+93868834636ee169ebb994e50b53e15ca4835647bac0eea2bcc80eefcfe15e12  ./discover-congo/congo-river/index.html
 3ea3a4e24312948d33ea1f1549df45a84fb9d765298c65cf50ba5c4eb46c60b0  ./discover-congo/conkouati/conkouati.css
 d89d6260f35fc28a77b516be50f22a9fcd9d50d980c4881a23d7741043c5b5bc  ./discover-congo/conkouati/images/boat-trip.jpg
 ea2591dda67922899c54830d79bd9a54769c88493744cde3f43e10add6c0fc80  ./discover-congo/conkouati/images/boat-trip.webp
@@ -882,7 +884,7 @@ d3359a3aa2c520aaa3fa672638fcec4aa746b1daa1eb7c088acecbc067fe9fe7  ./discover-con
 f6f26df05f4991ff130588fcf25652e32a18779be0f7b3544e1b8816ec647b82  ./discover-congo/garamba/images/safari-vehicle.webp
 7192efabe0e95a1f879e983355461dce04a9b4b1e4185823baa89b5d5318f4ef  ./discover-congo/garamba/images/white-rhinos.webp
 7295130631221960da0e75232017bd5a844b478fff69e8d24f1f922c0bd058bc  ./discover-congo/garamba/index.html
-39ea20c51689de95dbcfdec89f12c8d42fc33e0fc82121d76d7058d63b35ac2f  ./discover-congo/index.html
+ca2bf895148a15047c7b6c68f7b2328b05ec33669b97fbd37add3a9b6cd0edb2  ./discover-congo/index.html
 9101814a984c61ca62d3fad828040081e0298ec8a325fbb8f533b073b37eedc1  ./discover-congo/kinshasa/__next._full.txt
 a615f1bb1c7da9a9daa062ca661cf5b9d7edd8f58b0183461229efba33da3a0c  ./discover-congo/kinshasa/__next._tree.txt
 73dde089c3d03455715a509452421ba2e821f46cc9054e84012d33d10dd46bbc  ./discover-congo/kinshasa/__next.destinations.kinshasa.__PAGE__.txt
@@ -968,7 +970,7 @@ b6007eef667bdf16c65ccbb640fe2f321f18b891a63ce417550ae36993338eda  ./discover-con
 1f4c6cdb1e966b5663bbfa639f10b417d5773883c7a3adbb491dcfbca27c1bdd  ./discover-congo/zongo-falls/images/visitors-mist.webp
 00687b325fd6d3133addf766e4fcb4ac5ff87139db8bf3859ba5abcfddaec945  ./discover-congo/zongo-falls/images/visitors-selfie.webp
 a5752f04b1b4f067f6da914af4a385aa59b03c947d0e86278659cb44d8925870  ./discover-congo/zongo-falls/images/visitors-viewpoint.webp
-d52cc221649a0ed7ab031afa8820bcf04da70e71955f86b373eebc16ac97bc87  ./discover-congo/zongo-falls/index.html
+c37ec1780d1c10f58ac43f91fa70e61b29a2c2010cb75b5eef8ed3fffa9b0e0c  ./discover-congo/zongo-falls/index.html
 c7e72d4ec4cb3a8bda824eb9f2e3d1c0de3e15d2835a2e594866e68e67852f22  ./discover-congo/zongo-falls/zongo-falls.css
 f45c8907787dd03a1535ecd19dc9104811c4bcb64e173b3b919569dfd47b5f36  ./esim/__next._full.txt
 fbefd8b3ae4acb2197a97e54abcde4f40f17ed3007b1d72f0963d2e331495762  ./esim/__next._tree.txt
@@ -1160,7 +1162,7 @@ c6ee778f4dcf52e206701555a57d8742f9adbc88cc9b265094fb5d404155d899  ./lycamobile/a
 55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc  ./next.svg
 905968f48720c15f47cc058e56d77c7f9fd25524e698d0f5ffacac227e1cbdb8  ./privacy/index.html
 d5e554fa8ed73bc2ae208e42055953ebc3eefbffc0aa982244ba4d0dd1c4aa27  ./robots.txt
-b5ad32eeceed2ea631b63d9c4d9c05926c6f8c14432fa93582d9c2d9fab28bd0  ./sitemap.xml
+0b180052fdd8b3f50a024a76914bc81d11012ce756d7455d6dc8605250d6237b  ./sitemap.xml
 ed466d30df29e76cb9b3d0bce62c84db27f1e7b7a277a44e54232d4b6a662cf2  ./things-to-do/__next._full.txt
 5b98496b95fe426abb5d20654293a84f99ea633d67661e1667887e0cdb74b61f  ./things-to-do/__next._tree.txt
 eba1e64e792dc0fd1d79711f2cc40351ebdc7df4b8b870e23360cb71160aa54e  ./things-to-do/__next.things-to-do.__PAGE__.txt
