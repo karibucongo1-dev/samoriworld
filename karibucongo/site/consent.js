@@ -1,8 +1,10 @@
 /* Samori World consent manager (samori.net). Same behaviour and look as samori.co.uk/consent.js.
  * Optional analytics and affiliate-tracking scripts load ONLY after the visitor clicks "Accept".
  * The choice is stored in localStorage for 12 months, then asked again.
- * Static pages:  <script src="/consent.js" data-load="metricool,travelpayouts" defer></script>
- * React pages:   window.samoriConsent.load('travelpayouts')  (calls made before this file loads are queued)
+ * This is the karibucongo.com copy: it has its own Travelpayouts ID and a Google Fonts loader.
+ * Pages ask for a script by name, before this file loads:
+ *   (window.__samoriConsentQueue = window.__samoriConsentQueue || []).push('kc-travelpayouts', 'google-fonts');
+ * or with data-load="metricool" on the consent.js tag, or later with window.samoriConsent.load('...').
  */
 (function () {
   'use strict';
@@ -13,7 +15,9 @@
 
   /* Metricool hash for the main site; a page can override it with data-metricool-hash. */
   var METRICOOL_HASH = (me && me.getAttribute('data-metricool-hash')) || '80ef38afb3ce1d8cbe475d061ec93daa';
-  var TRAVELPAYOUTS_SRC = 'https://emrld.ltd/NTUxMTY5.js?t=551169';
+  /* Travelpayouts Drive script for the Karibu Congo project (551717, not samori.net's 551169). */
+  var TRAVELPAYOUTS_SRC = 'https://emrld.ltd/NTUxNzE3.js?t=551717';
+  var FONTS_HREF = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap';
 
   var loaders = {
     metricool: function () {
@@ -25,11 +29,21 @@
       };
       document.head.appendChild(s);
     },
-    travelpayouts: function () {
+    /* Not called 'travelpayouts': a browser still holding the older copy of this file would
+       load the samori.net ID under that name. An unknown name loads nothing. */
+    'kc-travelpayouts': function () {
       var s = document.createElement('script');
       s.src = TRAVELPAYOUTS_SRC;
       s.async = true;
+      s.setAttribute('data-cmp-ab', '2');
       document.head.appendChild(s);
+    },
+    /* Until this runs, pages use the system-ui fallback in their font-family. */
+    'google-fonts': function () {
+      var l = document.createElement('link');
+      l.rel = 'stylesheet';
+      l.href = FONTS_HREF;
+      document.head.appendChild(l);
     }
   };
 

@@ -49,16 +49,13 @@
 {"@type":"Question","name":"When is the best time to visit Zongo Falls?","acceptedAnswer":{"@type":"Answer","text":"The falls are at their fullest and loudest in the rainy season, with January often recommended, but the road is harder then. In the dry season the water is lower and the track easier."}},
 {"@type":"Question","name":"Is there somewhere to eat or stay at Zongo Falls?","acceptedAnswer":{"@type":"Answer","text":"Yes. Seli Safari Resort sits on the Inkisi River beside the falls, with a restaurant, a pool and chalets, villas and bungalows. Book ahead, especially at weekends."}}
 ]}</script>
-<!-- Travelpayouts and the YouTube video - load only after the visitor accepts cookies via consent.js -->
+<!-- Travelpayouts: loaded by consent.js only after the visitor accepts cookies -->
+<script>(window.__samoriConsentQueue = window.__samoriConsentQueue || []).push('kc-travelpayouts');</script>
+<!-- YouTube video - loads only after the visitor accepts cookies via consent.js -->
 <script>
 (function () {
   var tries = 0;
   function load() {
-    var s = document.createElement('script');
-    s.async = true;
-    s.setAttribute('data-cmp-ab', '2');
-    s.src = 'https://emrld.ltd/NTUxNzE3.js?t=551717';
-    document.head.appendChild(s);
     var v = document.querySelectorAll('iframe[data-kc-video]');
     for (var i = 0; i < v.length; i++) {
       var note = v[i].parentNode.querySelector('[data-kc-video-note]');
