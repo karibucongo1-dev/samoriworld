@@ -13,8 +13,8 @@ KC_LOCAL_DIR="karibucongo/site"
 KC_MANIFEST="karibucongo/last-sync.sha256"
 
 # Server files that never go into git and are never uploaded: image upload bundles,
-# hand-made backups, cPanel's SSL bookkeeping, the flight widget's runtime cache and its
-# config (which holds an API key and lives only on the server and in an ignored local copy).
+# hand-made backups, cPanel's SSL bookkeeping, the price widgets' runtime cache and their
+# configs (which hold an API key and live only on the server and in ignored local copies).
 KC_RSYNC_EXCLUDES=(
   --exclude='*.zip'
   --exclude='*.bak'
@@ -23,12 +23,13 @@ KC_RSYNC_EXCLUDES=(
   --exclude='/.well-known/ssl-manager/'
   --exclude='/kc-cache/'
   --exclude='/kc-flights-config.php'
+  --exclude='/kc-stays-config.php'
 )
 
 # Prints "sha256  ./path" for every tracked file under the current directory, sorted,
 # skipping the same files as KC_RSYNC_EXCLUDES. Runs the same way locally and over ssh.
 KC_MANIFEST_CMD="LC_ALL=C find . \( -path ./.well-known/ssl-manager -o -path ./kc-cache \) -prune -o -type f \
-! -name '*.zip' ! -name '*.bak' ! -name '*.bak-*' ! -name '*.bak.*' ! -name 'kc-flights-config.php' -print0 \
+! -name '*.zip' ! -name '*.bak' ! -name '*.bak-*' ! -name '*.bak.*' ! -name 'kc-flights-config.php' ! -name 'kc-stays-config.php' -print0 \
 | LC_ALL=C sort -z | xargs -0 -r sha256sum"
 
 kc_connection() {
