@@ -17,12 +17,12 @@ Branch `seo/samori-net-keyword-map-2026-12-18`, from `main` at `ce4e86c`. Not me
 | Singapore not indexed | Taken from the brief, not re-checked. URL unchanged |
 | Rankings and keyword volumes | Taken from the brief, not re-checked |
 | Whether the new titles match searches better than the old ones | Inferred from the keyword map; only Search Console can show it |
-| The brief lists "best time to visit" for Marrakech and Cairo, but also says not to target "best time" phrases in Group 3 | **Unresolved.** I followed the prohibition: neither page targets the phrase. The existing "Best time to go" fact box stays |
+| The brief lists "best time to visit" for Marrakech and Cairo, but also says not to target "best time" phrases in Group 3 | **Resolved by the owner, 18 Dec:** both pages get a short "Best Time to Visit" section as a supporting phrase. Titles and H1s stay on "where to stay", and karibucongo.com is unchanged |
 
 ## What changed on each page
 
 - **Opening paragraph:** a two-sentence direct answer. London, Dubai, Doha and Kenya already had one, now reworded.
-- **Planning section** (best time, how many days, stopover): added to 15 guides, using only facts already on that page.
+- **Planning section** (best time, how many days, stopover): added to 15 guides, using only facts already on that page. Marrakech and Cairo also have a short "Best Time to Visit" section, so 16 guides have new planning content.
 - **Headings:** matched to the main query and to the supporting phrases the page covers.
 - **Share tags and schema:** `og:`/`twitter:` titles and descriptions, and the Article JSON-LD headline, description and any `dateModified`, updated where they already existed. No new schema added.
 - **Maldives route heading:** said "7-Day Route" but the route ends on Day 8, so it now reads "7 Nights, 8 Days".
