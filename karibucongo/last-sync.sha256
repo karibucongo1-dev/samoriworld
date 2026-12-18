@@ -390,7 +390,7 @@ af472a1eeb2b3597cb47727ba0f4438c05fe06d6ad04762b03604367d3dd18df  ./destinations
 bd1ab1f39de608f1552f0d486d37c944eb502e00e65a794a7c3f1082bd666dec  ./destinations/johannesburg/images/sun-city-palace.webp
 e0e802ebd033cab7466f83a46329d303bb4bd6cfd5dd9634ba6fc6b73b02d229  ./destinations/johannesburg/images/tigers-wildlife-park.webp
 5486a6da90dfe640771aa93de90662506280873c179508bb190aaec9ed6c152e  ./destinations/johannesburg/images/white-lion.webp
-f0ceaafd0eb9789fc768592e260d12a8c3823c0b1549b981525ca67bef743f0a  ./destinations/johannesburg/index.html
+cbabb4e5ae36a556f346da4aa2205d8eea06aed769de1c6effd03e6103e73664  ./destinations/johannesburg/index.html
 7fea94ea9a78c3a76053dd8eb707e4cfa389f52be7de4a18adbedeba0a3b7660  ./destinations/karibucongo.com-index-card.html
 3af763e195753bdc2569dce3104b2f2b2b691056f9ec36ddf94aaa0a50ae4301  ./destinations/kenya/images/amboseli.jpg
 f3fffe453100cef9663c4b5a132a3777fa6990a07f73b64bcebced30c9408ad7  ./destinations/kenya/images/diani-beach.jpg
@@ -417,7 +417,7 @@ f1a705560d58e4051a1d36c14a4f9a23c012ea41a8fbfc68f93c38f74dedecd7  ./destinations
 ed2558f6bf6a5e11e4bf58e3daeb908b29f2cc758468dc65067900ceb9314e82  ./destinations/kenya/images/sheldrick-wildlife-trust.jpg
 a9c40b6b3aa8e6e5c69f10a79d5909c2bdef58fd9a82ea48c497999cdcd73a01  ./destinations/kenya/images/watamu-beach.jpg
 29d0ffe649ccafaa3120fb7bc5dee63f0069f7f77a4c3aea0d193440604b4cbd  ./destinations/kenya/images/watamu-snorkeling.jpg
-86da0077c1a1a7e571604a725d55e789b4d0ec33d3f26122e74d518f97f2bc76  ./destinations/kenya/index.html
+33cf88e433bba3c88f6ae7a851e93b010da993adcd325bd77d1141059f9d9218  ./destinations/kenya/index.html
 f0a44af44c6be53532e504bd8be7673691f6b2dcc987a52d0e5f040aba62d00b  ./destinations/kinshasa/__next._full.txt
 a615f1bb1c7da9a9daa062ca661cf5b9d7edd8f58b0183461229efba33da3a0c  ./destinations/kinshasa/__next._tree.txt
 ecf510fd3f8b7c6188be977bf835293831e6c4bc5f1a06e4b147318ca6ec0078  ./destinations/kinshasa/__next.destinations.kinshasa.__PAGE__.txt
@@ -610,7 +610,7 @@ f118f41439d3b303ac58a8c11e4e686f88c978cfccfab5f0c7226d2ea6675a8b  ./destinations
 bc88521445fa6ab45920c75aa9a2c8a06f7ae77a361e1b1a2bdb17aa6ef3faf1  ./destinations/mauritius/images/mauritius-airport.jpg
 c8b543fcae230f4254d8eec6ddd02ac6b7274602d42130cf5b72b4aaf8500914  ./destinations/mauritius/images/mont-choisy-beach.jpg
 d61210130ddc9f754dda5b7046736e5618769902dc4898e60bb72a2ebf6c902a  ./destinations/mauritius/images/ssr-botanical-garden.jpg
-7671c390e66ca670073dc92f7824b16dd3014d32e809afde5cf1849698e8e861  ./destinations/mauritius/index.html
+aa1c7fca085e6b83b87817ac48201211950e7da37140194c78b52d7f10e2dacc  ./destinations/mauritius/index.html
 ba17c08b18de123e1d102a5229fdfdef4a5982edbb7c2f3f233eb2e19c8a1efa  ./destinations/muanda/images/banana-port.jpg
 0e7ab0fa82730255eda52ac502ed418c8871ccde7d9ba9a3323cdd238adda509  ./destinations/muanda/images/banana-port.webp
 9b32ed42880ec41a03551a14770fb358fd3f717e3de522c6321d329a5b915ebd  ./destinations/muanda/images/beach-cabanas-wide.jpg
@@ -806,7 +806,7 @@ d7fc1a12484dfdd8adf0ac1a286ca1fed12da44427da7c9c0af221195a98b931  ./destinations
 e6a0a713227fbd6cf3faeb16fa90634cc0bfb42e22c9eac0b218579df0a5e524  ./destinations/zanzibar/images/the-rock-restaurant.jpg
 4c3af6e40e6bb5de8857c8fafdd2ad3066158bbc7eb3b7f878cc08224536a518  ./destinations/zanzibar/images/zanzibar-airport-checkin.jpg
 fcec2fc8a6eb7f630187fb501f85e89dbc151f52c60757a907a5e1a818a75bed  ./destinations/zanzibar/images/zanzibarista-restaurant.jpg
-6276e2374347bc65c03ba574eaeb7bcd1feecaa2e64cf38c3d16691f18f21b65  ./destinations/zanzibar/index.html
+9d84b52cb2ce0f143719c7092027f7ec26b606336447a6a97a9a9e221a0c049a  ./destinations/zanzibar/index.html
 c7e72d4ec4cb3a8bda824eb9f2e3d1c0de3e15d2835a2e594866e68e67852f22  ./discover-congo/bombo-lumene/bombo-lumene.css
 b6bbba20dcbd6200889bdcc6bb79a313f26634e7b21cf9886070926c0bce21a1  ./discover-congo/bombo-lumene/images/flowers-butterfly.webp
 e1514a9ed9634e960fff48f81b3087b12a849e17e04944abda3b6c2ac232c490  ./discover-congo/bombo-lumene/images/forest-canopy.webp
