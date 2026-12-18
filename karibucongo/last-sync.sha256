@@ -303,7 +303,7 @@ cc932f3a80b2e1ba8564f8e30cb69730495257fbde1c96c026edf89d98184c47  ./destinations
 2ab79e5a5cb6863411b6c838b1c720f5da1b73f862a097a272371f0a24d56fc4  ./destinations/cairo/images/saqqara-djoser-entrance.webp
 8e36e88f40ef8752653b41a6189ca264b9345654af38023fdbe675029a64d30d  ./destinations/cairo/images/saqqara-step-pyramid.webp
 771c0719e37008bbeffa9bd4a2114d05a015dccbba67b8fe734a94e05896ab68  ./destinations/cairo/images/waldorf-astoria-cairo.webp
-7962c664a34f6ecb2f3b2ba3ddef62ac7d35b5f435a377632dd5728e5aeecf7c  ./destinations/cairo/index.html
+69a38df7e0573caa254a650cd1977c57eb0f52103d2ada3b89b3e94819566406  ./destinations/cairo/index.html
 8c6d07502cc16876b6f0a382c64109d53706827c476c50c2c12d9bff9bb21f25  ./destinations/doha/images/Aspire-Zone-Doha-Sport-City.webp
 0468d2a8d6d9daa1d18416a534a51d7b8b76bf602503b8a170e4e0b7080e6bcd  ./destinations/doha/images/Desert_sunset_safari.jpg
 0fac6dedc94dd59374357659f4cc6f21433108e3f33cb508a14ba66d965e4af1  ./destinations/doha/images/Doha-Airport.png
@@ -610,7 +610,7 @@ f118f41439d3b303ac58a8c11e4e686f88c978cfccfab5f0c7226d2ea6675a8b  ./destinations
 bc88521445fa6ab45920c75aa9a2c8a06f7ae77a361e1b1a2bdb17aa6ef3faf1  ./destinations/mauritius/images/mauritius-airport.jpg
 c8b543fcae230f4254d8eec6ddd02ac6b7274602d42130cf5b72b4aaf8500914  ./destinations/mauritius/images/mont-choisy-beach.jpg
 d61210130ddc9f754dda5b7046736e5618769902dc4898e60bb72a2ebf6c902a  ./destinations/mauritius/images/ssr-botanical-garden.jpg
-aa1c7fca085e6b83b87817ac48201211950e7da37140194c78b52d7f10e2dacc  ./destinations/mauritius/index.html
+bab89035cff56e18c9146db315edd1d860aec3846306c80c64d15d868dabfcac  ./destinations/mauritius/index.html
 ba17c08b18de123e1d102a5229fdfdef4a5982edbb7c2f3f233eb2e19c8a1efa  ./destinations/muanda/images/banana-port.jpg
 0e7ab0fa82730255eda52ac502ed418c8871ccde7d9ba9a3323cdd238adda509  ./destinations/muanda/images/banana-port.webp
 9b32ed42880ec41a03551a14770fb358fd3f717e3de522c6321d329a5b915ebd  ./destinations/muanda/images/beach-cabanas-wide.jpg
@@ -739,7 +739,7 @@ f225a1db394e37f1f092d928509ec198fb3f457df35ddbb0a681b6317d969216  ./destinations
 2728a76aa488ff6bc32c0c72fe293af88c48f59c87ba64a282ecc586bf0255d4  ./destinations/seychelles/images/perrys-grill.jpg
 28c7db350a5ffecc028b60ef689c3870284ee3e2b218089b496cf28fb776b332  ./destinations/seychelles/images/seychelles-international-airport.jpg
 b2918efbfcce7759f6cbb2e2ca7d060a780db2a173e4deaa5bfdd4d61b977657  ./destinations/seychelles/images/valle-de-mai.jpg
-9f4013eb65002e33aec3e20134dd823d16893f70f6b30efceb8d6f5d0d6832e1  ./destinations/seychelles/index.html
+d200d533cf27b081382d26bda00a259f804b41450fa287ea28f6064bcdf7bd87  ./destinations/seychelles/index.html
 9e8f9a95049feb4e965e83277907cec69a26b50b7d6bcff5ad4c2a197de4eb8f  ./destinations/singapore/images/banyan-tree-mandai.jpg
 b069aab2fd905f92373a6e00d3ea3f067d4703158c9db2ddb1b1918cda426f7c  ./destinations/singapore/images/candlelight-concert.jpg
 20bcde83e290bb8f5b118b28698927beb128bfc164e3cf552bc16826776f2ea9  ./destinations/singapore/images/changi-airport-jewel.jpg
