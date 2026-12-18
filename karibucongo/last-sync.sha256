@@ -276,7 +276,10 @@ a65bcaf4236d6ccc892388671c5622477a9ecc5490b06267e267facf6cc70937  ./destinations
 dceef1145a76e2d94f4b8de16a23a528a89b63f673d3607a8151407dcc55b7e2  ./destinations/barcelona/images/sagrada-familia-blossom.webp
 a662677a6e9291214dce70100003e1d67755c78206a370fa4ffae491dab220e4  ./destinations/barcelona/images/seafront-restaurant-terrace.webp
 12d2f7aa0fae14bd1ab32b0b3634bb73dba9a84f361a78f49cf216d43724b543  ./destinations/barcelona/index.html
-659dc4c8f284ae24967ad63dd35881e2663e3bb4f30ef3f599e4fa6e31f245f2  ./destinations/brazzaville/index.html
+a6385bd1274ab31ad5b0389de2d38f3188f750cda8f93377b30c41d71a28edcf  ./destinations/brazzaville/index.html
+ae3aebd52d335116e502fccc23965410148333cffcd18118125b433fbef40578  ./destinations/brussels/images/brussels-airlines-a320neo.webp
+d2183d6ca9c8bf173b5fa0d08db84cd385eda0510a98e7b161380317b0de2200  ./destinations/brussels/images/brussels-airport-zaventem.webp
+89bd5d59fdc8a998b8a3900df7234d7500cd9be0dd127905d6cd6dd1f63db05e  ./destinations/brussels/index.html
 da8aee746fc8496f7f7085365e670e9ce371c9cf1577d5bd4c9a9546134c02c0  ./destinations/cairo/images/cairo-airport-arrivals.webp
 3d5f396e066c08c9711153a3bf0df03644e66483f0cd863ffc42720bd912a5df  ./destinations/cairo/images/citadel-muhammad-ali-mosque.webp
 2072491f67eb333ed337dd468cb67536d4618b2453051a94d8547092ed0b7c02  ./destinations/cairo/images/desert-quad-biking.webp
@@ -340,7 +343,7 @@ e659f4e9bdcc338c86a95f8150302c402a74800ea3e5c98d4bdc02d6a160adbb  ./destinations
 7c316f7f4bf42d3276e2067905d226284f135a1995a851be5c11c0684eec8803  ./destinations/dubai/images/palm-jumeirah-view.webp
 d74e4838b1a17568c3cee89dba20f144ba674ee23e115e85437d4594f62f1dea  ./destinations/dubai/images/sheikh-zayed-road.webp
 40e9a0f9957facf31544818067d3557595504bb9b615b57a621521201c6a1fa4  ./destinations/dubai/index.html
-82284c53f425239e47a70df0e4a5f0f7f9f1c6751d4f6c507cc4c91a329319fa  ./destinations/index.html
+fe53d7ec93e5b55584fb37f9b4bfbc1b20b59d6e023315894172b6c3b755f52e  ./destinations/index.html
 ba2797e79b6faaf25986e1080d7fbaeb023ad26878c0356c5d1c10184690142e  ./destinations/index.html-bak
 622ddcf4ef8de45a2ec5e792d8c981b1a03f29a830bef909362b50c2cfb8bb8e  ./destinations/index.txt
 dbed08690005fdcd806f7fa7c9688c0eefe6742e6cea9f003b1816b1a5989fe9  ./destinations/istanbul/images/balat-colourful-houses.jpg
@@ -421,7 +424,7 @@ a9c40b6b3aa8e6e5c69f10a79d5909c2bdef58fd9a82ea48c497999cdcd73a01  ./destinations
 f0a44af44c6be53532e504bd8be7673691f6b2dcc987a52d0e5f040aba62d00b  ./destinations/kinshasa/__next._full.txt
 a615f1bb1c7da9a9daa062ca661cf5b9d7edd8f58b0183461229efba33da3a0c  ./destinations/kinshasa/__next._tree.txt
 ecf510fd3f8b7c6188be977bf835293831e6c4bc5f1a06e4b147318ca6ec0078  ./destinations/kinshasa/__next.destinations.kinshasa.__PAGE__.txt
-35d573805678c19ea509fd1741ecc96d9b03c84661d72743ba7989e7bdde9f09  ./destinations/kinshasa/index.html
+0d6d9320fcd8a6b1888f261808429198bfde0c03285ccf84d5dd8787dd2bb514  ./destinations/kinshasa/index.html
 f0a44af44c6be53532e504bd8be7673691f6b2dcc987a52d0e5f040aba62d00b  ./destinations/kinshasa/index.txt
 979e6c5a09f138db84ab0e25c8cb18cb31ef3f00b8189b1c5b0a528627ab526f  ./destinations/kuala-lumpur/images/central-market-facade.jpg
 90385dbf0066c56e3e7107345c5a805b806724c47e6cce48791816b69fbdfd3e  ./destinations/kuala-lumpur/images/central-market-interior.jpg
@@ -505,7 +508,7 @@ b4019bce8d08deb994be96755a8d3fa6edeab757793e3ea3cae7fd285680269e  ./destinations
 8e50937126cbbd95b2611efa9cb4b79c112ca0193eea2f126e6f812dfa5ab785  ./destinations/los-angeles/images/Venice-Canals.jpg
 a1f4e87229d810ed0d6d6e26b76b9d1845b7f177b259ff8df5a55b74caa4f971  ./destinations/los-angeles/images/Walt-Disney-Concert-Hall.jpg
 f4c72c78d7b57dbd7b40c0569afe32dda9c8512a07797311e1419b7503e56d95  ./destinations/los-angeles/index.html
-983d75d2ed924edb44b40c721fb84136fa2b8df7c097468d58702edec15c19f5  ./destinations/lubumbashi/index.html
+2a26633420dfd1b4c6f5ae3e84a5508a9c5c002e73df5a73daacd34bdd157fbc  ./destinations/lubumbashi/index.html
 f49652f3d02839391dc7661d338db74ec21c8f15232c77a416df26145c3c3c07  ./destinations/maldives/images/beach-dining-seafood.webp
 5e93e00462b88b3d183dba89f58ce59c72e5f6115be09840ef510ad0fe2bcad7  ./destinations/maldives/images/beach-swing-sunset.webp
 8598fa41c2a0c46732f43c4e1640c0a6a7968942af6326cfb688b2bbffee9217  ./destinations/maldives/images/clear-kayak-aerial.webp
@@ -1150,7 +1153,7 @@ ad20667f794255294be4355ba4818ffba499d62ad25e51c03526c959135545da  ./images/stay-
 bdbd6c8ebf310b6178001dd806c172436e5e7152ffe89f9676f86131765d3407  ./kc-stays-config.example.php
 a3782d53de6f252e90d573f1f22fc93426475d5de029bc6176b7faf29d1ed3c4  ./kc-stays-widget.js
 7f4a785bd4dfd51c8cc9efbd47d7a3b8181408957e82ce5539455a8bd7e268a9  ./kc-stays.php
-1353a2ed2a039d060245c24ebef7c75effc754b7520b299bdbcddc043b45bb66  ./llms.txt
+69613e0d3155920a970a737d708ddeb08d27f0cdfbc8a2a065afa0df70193cdc  ./llms.txt
 10cb1d2de2b888c2a1a0e12b0ffafdd1cd5f86f83ade95ac2f30d6ed73fdadff  ./lycamobile/assets/app-screenshot.png
 252f74563b66e6f07c666a48ea6617d6414ebaea58e14df4037f00b31c365ae7  ./lycamobile/assets/banner-blue.webp
 ffd509d5c70be39e887c4154072c31a2f2b28be2b7743dd8c1b6a403c4a0dcd0  ./lycamobile/assets/logo-full.png
@@ -1161,7 +1164,7 @@ c6ee778f4dcf52e206701555a57d8742f9adbc88cc9b265094fb5d404155d899  ./lycamobile/a
 55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc  ./next.svg
 905968f48720c15f47cc058e56d77c7f9fd25524e698d0f5ffacac227e1cbdb8  ./privacy/index.html
 d5e554fa8ed73bc2ae208e42055953ebc3eefbffc0aa982244ba4d0dd1c4aa27  ./robots.txt
-0b180052fdd8b3f50a024a76914bc81d11012ce756d7455d6dc8605250d6237b  ./sitemap.xml
+1c7bb0f8477638d9d2d1a58573f64fc4774f40929b942bae18904c4684539946  ./sitemap.xml
 ed466d30df29e76cb9b3d0bce62c84db27f1e7b7a277a44e54232d4b6a662cf2  ./things-to-do/__next._full.txt
 5b98496b95fe426abb5d20654293a84f99ea633d67661e1667887e0cdb74b61f  ./things-to-do/__next._tree.txt
 eba1e64e792dc0fd1d79711f2cc40351ebdc7df4b8b870e23360cb71160aa54e  ./things-to-do/__next.things-to-do.__PAGE__.txt
