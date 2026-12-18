@@ -37,6 +37,7 @@ export const destinationCards: DestinationCard[] = [
   { slug: 'rome', name: 'Rome', region: 'Europe', image: '/destinations/rome/images/colosseum-rome.jpg', alt: 'The Colosseum in Rome', blurb: 'Ancient ruins, Baroque fountains, and a plate of cacio e pepe on every corner' },
   { slug: 'barcelona', name: 'Barcelona', region: 'Europe', image: '/destinations/barcelona/images/casa-mila-la-pedrera.webp', alt: 'Casa Milà (La Pedrera) in Barcelona', blurb: "Gaudí's landmarks, medieval lanes and tapas in a walkable seaside city" },
   { slug: 'istanbul', name: 'Istanbul', region: 'Europe', image: '/destinations/istanbul/images/hagia-sophia.jpg', alt: 'Hagia Sophia and the Istanbul skyline', blurb: 'Domes, bazaars, and ferries between two continents' },
+  { slug: 'brussels', name: 'Brussels', region: 'Europe', image: '/destinations/brussels/images/atomium.webp', alt: 'The Atomium in Brussels', blurb: 'A giant steel atom, a gilded square and Belgian chocolate, all within a short ride' },
 
   // Middle East
   { slug: 'dubai', name: 'Dubai', region: 'Middle East', image: '/destinations/dubai/images/dubai-international-airport-dxb.jpg', alt: 'Dubai skyline', blurb: 'Record-breaking towers, desert dunes, and souks in between' },
