@@ -1,3 +1,14 @@
+
+### AutoSSL-Satellite Don't Edit Below This Line ###
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	# Force HTTPS
+	RewriteCond %{HTTPS} off
+	RewriteCond %{HTTP:X-Forwarded-SSL} !on
+	RewriteRule ^(.*)$ "https://%{HTTP_HOST}%{REQUEST_URI}" [R=301,L]
+</IfModule>
+### AutoSSL-Satellite Don't Edit Above This Line ###
+
 # 2026-11-22 SEO: legacy /discover-congo/ aliases are exact duplicates of /destinations/ pages (301)
 RedirectMatch 301 ^/discover-congo/brazzaville/?$ https://www.karibucongo.com/destinations/brazzaville/
 RedirectMatch 301 ^/discover-congo/kinshasa/?$ https://www.karibucongo.com/destinations/kinshasa/
