@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import TripComLink from '@/components/TripComLink';
 
 /* Hotel search that opens Klook's hotel results, tracked through Travelpayouts
    (Klook programme 137). Klook needs its own numeric city id, so destinations
@@ -130,6 +131,9 @@ export default function KlookHotelSearch() {
         </button>
       </form>
       {error && <p role="alert" className="mt-2 text-sm text-red-600 dark:text-red-400">{error}</p>}
+      <p className="mt-3 text-sm">
+        <TripComLink />
+      </p>
       <p className="mt-2 text-xs text-zinc-500 dark:text-zinc-400">
         Opens hotel results on Klook or Agoda in a new tab. We may earn a commission if you book, at no extra cost to you.
       </p>
