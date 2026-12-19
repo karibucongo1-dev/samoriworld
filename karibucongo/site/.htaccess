@@ -17,7 +17,7 @@ RedirectMatch 301 ^/discover-congo/lubumbashi/?$ https://www.karibucongo.com/des
 RedirectMatch 301 ^/discover-congo/muanda/?$ https://www.karibucongo.com/destinations/muanda/
 RedirectMatch 301 ^/discover-congo/pointe-noire/?$ https://www.karibucongo.com/destinations/pointe-noire/
 
-# 2026-12-19: the Bali budget guide belongs to samori.net (301)
+# 2026-12-19 SEO: Bali guide belongs on samori.net only (301)
 RedirectMatch 301 ^/blog/bali-budget-guide/?$ https://www.samori.net/blog/bali-budget-guide/
 
 # Security rules (copied from samori.net, 26 Sep 2026)
