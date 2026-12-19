@@ -20,6 +20,9 @@ RedirectMatch 301 ^/discover-congo/pointe-noire/?$ https://www.karibucongo.com/d
 # 2026-12-19 SEO: Bali guide belongs on samori.net only (301)
 RedirectMatch 301 ^/blog/bali-budget-guide/?$ https://www.samori.net/blog/bali-budget-guide/
 
+# 2026-12-19: stray nested copy of the Abuja guide (301)
+RedirectMatch 301 ^/destinations/abuja/abuja(/(index\.html)?)?$ https://www.karibucongo.com/destinations/abuja/
+
 # Security rules (copied from samori.net, 26 Sep 2026)
 Options -Indexes
 <IfModule mod_headers.c>
