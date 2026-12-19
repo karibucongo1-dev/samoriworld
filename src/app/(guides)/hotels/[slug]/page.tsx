@@ -5,6 +5,7 @@ import { absoluteUrl, SITE_ID, SITE_NAME } from '@/lib/site-config';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import JsonLd from '@/components/JsonLd';
+import TripComLink from '@/components/TripComLink';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -200,9 +201,15 @@ export default async function HotelGuidePage({ params }: PageProps) {
             <Area key={area.heading} area={area} guideKey={guide.key} />
           ))}
 
+          {SITE_ID === 'samori-net' && (
+            <p className="mt-8 text-sm">
+              <TripComLink />
+            </p>
+          )}
+
           {guide.areas.some((a) => a.agodaQuery) && (
             <p className="mt-8 text-xs leading-relaxed text-zinc-500 dark:text-zinc-500">
-              Agoda links are affiliate links: we may earn a commission if you book, at no extra cost to you.
+              {SITE_ID === 'samori-net' ? 'Agoda and Trip.com' : 'Agoda'} links are affiliate links: we may earn a commission if you book, at no extra cost to you.
             </p>
           )}
 
