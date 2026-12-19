@@ -9,7 +9,7 @@
    Klook has no Kinshasa hotels (checked 26 Sep 2026). */
 (function () {
   'use strict';
-  var TRACKED = 'https://tp.media/r?campaign_id=137&marker=746332&p=4110&trs=551169&u=';
+  var TRACKED = 'https://tp.media/r?campaign_id=137&marker=746332&p=4110&trs=551717&u=';
   var AGODA_TRACKED = 'https://www.anrdoezrs.net/click-101874517-13989171?sid=karibucongo&url=';
   var AGODA_SEARCH = 'https://www.agoda.com/en-gb/search';
   var DEST = [
