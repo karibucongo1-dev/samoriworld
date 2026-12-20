@@ -62,7 +62,6 @@ export default function EsimPage() {
             { name: 'GigSky', href: 'https://gigsky.tpx.lu/znwNJYo3' },
             { name: 'Airalo', href: 'https://airalo.tpx.lu/P6A2GrV6' },
             { name: 'Drimsim', href: 'https://drimsim.tpx.lu/QymqQje4' },
-            { name: 'NordVPN', href: 'https://nordvpn.tpx.lu/OZnbMTO9' },
             { name: 'Saily', href: 'https://saily.tpx.lu/jPGH22EF' },
           ]}
         />

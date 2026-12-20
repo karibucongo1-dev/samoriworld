@@ -68,17 +68,6 @@ export default function FlightsPage() {
           />
         </div>
       </section>
-      <section className="mx-auto max-w-6xl px-6 pb-16">
-        <div className="rounded-2xl border border-black/5 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-zinc-900">
-          <h2 className="font-semibold text-zinc-900 dark:text-zinc-50">Traveling by ferry or cruise?</h2>
-          <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">Compare sea routes and crossings alongside your flight search.</p>
-          <ProviderLinks
-            providers={[
-              { name: 'Searadar', href: 'https://searadar.tpx.lu/63boYchk' },
-            ]}
-          />
-        </div>
-      </section>
       <section className="bg-zinc-50 py-16 dark:bg-zinc-950">
         <div className="mx-auto max-w-6xl px-6">
           <h2 className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-3xl">Fly Smarter</h2>
