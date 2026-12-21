@@ -63,6 +63,7 @@ export default function EsimPage() {
             { name: 'Airalo', href: 'https://airalo.tpx.lu/P6A2GrV6' },
             { name: 'Drimsim', href: 'https://drimsim.tpx.lu/QymqQje4' },
             { name: 'Saily', href: 'https://saily.tpx.lu/jPGH22EF' },
+            { name: 'Simbye', href: 'https://simbyellc.sjv.io/QYojQA' },
           ]}
         />
       </section>
