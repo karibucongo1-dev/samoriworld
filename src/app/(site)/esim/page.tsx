@@ -63,9 +63,12 @@ export default function EsimPage() {
             { name: 'Airalo', href: 'https://airalo.tpx.lu/P6A2GrV6' },
             { name: 'Drimsim', href: 'https://drimsim.tpx.lu/QymqQje4' },
             { name: 'Saily', href: 'https://saily.tpx.lu/jPGH22EF' },
-            { name: 'Simbye', href: 'https://simbyellc.sjv.io/QYojQA' },
+            { name: 'Simbye', href: 'https://simbyellc.sjv.io/QYojQA?subId1=samorinet' },
           ]}
         />
+        <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+          15% off Simbye eSIMs with code OMAR15. Not valid on phone numbers or wallet top-ups, and cannot be combined with other codes. Affiliate code: we may earn a commission when you use it.
+        </p>
       </section>
       <section className="bg-zinc-50 py-16 dark:bg-zinc-950">
         <div className="mx-auto max-w-6xl px-6">
