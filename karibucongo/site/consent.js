@@ -62,6 +62,27 @@
     var notes = document.querySelectorAll('[data-consent-note]');
     for (var j = 0; j < notes.length; j++) notes[j].parentNode.removeChild(notes[j]);
   };
+  /* YouTube videos. The page HTML holds each one as <iframe hidden data-kc-video="..."> with no src,
+     next to a [data-kc-video-note] placeholder (title, Accept button, Watch on YouTube link).
+     Nothing is fetched from YouTube until the visitor accepts. */
+  loaders.videos = function () {
+    var list = document.querySelectorAll('iframe[data-kc-video]');
+    for (var i = 0; i < list.length; i++) {
+      var f = list[i];
+      if (!f.getAttribute('src')) f.src = f.getAttribute('data-kc-video');
+      f.hidden = false;
+    }
+    var notes = document.querySelectorAll('[data-kc-video-note]');
+    for (var j = 0; j < notes.length; j++) notes[j].parentNode.removeChild(notes[j]);
+  };
+  function videoButtons() {
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var b = t && t.closest ? t.closest('[data-kc-video-accept]') : null;
+      if (b) { e.preventDefault(); decide('granted'); }
+    });
+  }
+
   function widgetNotes() {
     if (read() === 'granted') return;
     var list = document.querySelectorAll('script[data-consent-src]');
@@ -139,7 +160,7 @@
     });
     var p = document.createElement('p');
     css(p, { margin: '0 0 12px' });
-    p.appendChild(document.createTextNode('We’d like to use optional analytics and affiliate-tracking scripts (Google Analytics, Metricool and Travelpayouts). They only load if you accept. '));
+    p.appendChild(document.createTextNode('We’d like to use optional analytics and affiliate-tracking scripts (Google Analytics, Metricool and Travelpayouts) and show YouTube videos. They only load if you accept. '));
     var a = document.createElement('a');
     a.href = '/privacy/';
     a.textContent = 'Privacy policy';
@@ -234,7 +255,8 @@
     footerLinks();
     watchFooter();
     widgetNotes();
-    request('widgets');
+    videoButtons();
+    request(['widgets', 'videos']);
     var attr = me && me.getAttribute('data-load');
     if (attr) request(attr.split(',').map(function (s) { return s.trim(); }));
     request(window.__samoriConsentQueue || []);
