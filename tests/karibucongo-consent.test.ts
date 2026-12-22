@@ -79,6 +79,7 @@ function run(choice: 'granted' | 'denied' | null) {
   const document = {
     currentScript: null,
     readyState: 'complete',
+    addEventListener() {},
     documentElement: {},
     body: el(),
     head: { appendChild: (n: { src?: string; href?: string }) => added.push(n.src ?? n.href ?? '') },
@@ -103,4 +104,37 @@ test('consent.js loads the queued scripts only after Accept, and only once', () 
   const added = run('granted');
   assert.equal(added.filter((u) => u === DRIVE).length, 1);
   assert.equal(added.length, 2);
+});
+
+const YOUTUBE = /(?:youtube(?:-nocookie)?\.com|youtu\.be|ytimg\.com|googlevideo\.com|ggpht\.com)/i;
+
+/** YouTube iframes, thumbnails or scripts that would load before consent. */
+function ungatedVideo(html: string): string[] {
+  const page = html.replace(/<!--[\s\S]*?-->/g, '');
+  const found: string[] = [];
+  for (const [tag] of page.matchAll(/<(?:iframe|img|script|link|embed|object|source|video)\b[^>]*>/gi)) {
+    const url = tag.match(/\s(?:src|href|data|poster|srcset)=["']([^"']+)/i)?.[1] ?? '';
+    if (YOUTUBE.test(url)) found.push(tag.slice(0, 120));
+  }
+  return found;
+}
+
+test('karibucongo pages never load YouTube before consent', () => {
+  const bad = files('.html').flatMap((f) => ungatedVideo(read(f)).map((hit) => `${f}: ${hit}`));
+  assert.deepEqual(bad, []);
+  assert.equal(ungatedVideo('<iframe src="https://www.youtube-nocookie.com/embed/x"></iframe>').length, 1);
+  assert.equal(ungatedVideo('<img src="https://i.ytimg.com/vi/x/hqdefault.jpg">').length, 1);
+  assert.equal(ungatedVideo('<iframe hidden data-kc-video="https://www.youtube-nocookie.com/embed/x"></iframe>').length, 0);
+});
+
+test('every gated video has a placeholder with an Accept button and a YouTube link, and loads consent.js', () => {
+  for (const f of files('.html')) {
+    const html = read(f);
+    const videos = html.match(/<iframe hidden data-kc-video=/g)?.length ?? 0;
+    if (!videos) continue;
+    assert.equal(html.match(/<div data-kc-video-note/g)?.length, videos, `${f}: placeholders`);
+    assert.equal(html.match(/data-kc-video-accept/g)?.length, videos, `${f}: Accept buttons`);
+    assert.match(html, /src\s*=\s*["']\/consent\.js/, `${f} never loads consent.js`);
+  }
+  assert.ok(read('consent.js').includes('loaders.videos = function'));
 });
