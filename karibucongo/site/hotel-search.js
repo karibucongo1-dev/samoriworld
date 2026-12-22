@@ -186,5 +186,17 @@
       new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+  /* Wait until React has taken over the page before changing it (React #418 and #423). */
+  function afterHydration() {
+    if (!window.__next_f) { init(); return; }
+    var tries = 0;
+    (function wait() {
+      var f = document.querySelector('footer');
+      var ready = f && Object.keys(f).some(function (k) { return k.indexOf('__reactFiber') === 0; });
+      if (ready || ++tries > 200) { setTimeout(init, 200); }
+      else { setTimeout(wait, 50); }
+    })();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', afterHydration);
+  else afterHydration();
 })();
