@@ -207,9 +207,22 @@ export default async function HotelGuidePage({ params }: PageProps) {
             </p>
           )}
 
+          {guide.trip1 && (
+            <p className="mt-3 text-sm">
+              <a
+                href={guide.trip1.href}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+                className="font-semibold text-teal-700 underline hover:text-teal-800 dark:text-teal-400"
+              >
+                Check {guide.trip1.city} hotels on trip1
+              </a>
+            </p>
+          )}
+
           {guide.areas.some((a) => a.agodaQuery) && (
             <p className="mt-8 text-xs leading-relaxed text-zinc-500 dark:text-zinc-500">
-              {SITE_ID === 'samori-net' ? 'Agoda and Trip.com' : 'Agoda'} links are affiliate links: we may earn a commission if you book, at no extra cost to you.
+              {SITE_ID === 'samori-net' ? (guide.trip1 ? 'Agoda, Trip.com and trip1' : 'Agoda and Trip.com') : 'Agoda'} links are affiliate links: we may earn a commission if you book, at no extra cost to you.
             </p>
           )}
 
