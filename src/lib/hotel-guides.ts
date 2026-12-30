@@ -27,6 +27,8 @@ export interface HotelGuide {
   destinationGuide?: string;
   /** Optional ISO date the guide was last reviewed; used as dateModified in the Article JSON-LD. */
   updated?: string;
+  /** Optional trip1 (Impact) tracking link to this city's hotel page. */
+  trip1?: { city: string; href: string };
   areas: HotelArea[];
   comparisonTable: { headers: string[]; rows: string[][] };
   faqs: { question: string; answer: string }[];
@@ -41,6 +43,7 @@ export const hotelGuides: HotelGuide[] = [
   {
     key: 'dubai',
     site: 'samori-net',
+    trip1: { city: 'Dubai', href: 'https://trivialou.pxf.io/vDRx5d' },
     title: 'Where to Stay in Dubai',
     metaTitle: 'Where to Stay in Dubai — Best Areas & Hotels',
     directAnswer:
@@ -131,6 +134,7 @@ export const hotelGuides: HotelGuide[] = [
   {
     key: 'kenya',
     site: 'samori-net',
+    trip1: { city: 'Nairobi', href: 'https://trivialou.pxf.io/xJ4QV5' },
     title: 'Where to Stay in Kenya',
     metaTitle: 'Where to Stay in Kenya — Best Areas & Hotels',
     directAnswer:
@@ -205,6 +209,7 @@ export const hotelGuides: HotelGuide[] = [
   {
     key: 'london',
     site: 'samori-net',
+    trip1: { city: 'London', href: 'https://trivialou.pxf.io/9V5O4W' },
     title: 'Where to Stay in London',
     metaTitle: 'Where to Stay in London — Best Areas & Hotels',
     directAnswer:
@@ -281,6 +286,7 @@ export const hotelGuides: HotelGuide[] = [
   {
     key: 'doha',
     site: 'samori-net',
+    trip1: { city: 'Doha', href: 'https://trivialou.pxf.io/5k9Y2j' },
     title: 'Where to Stay in Doha',
     metaTitle: 'Where to Stay in Doha — Best Areas & Hotels',
     directAnswer:
